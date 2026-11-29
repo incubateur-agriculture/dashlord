@@ -22,16 +22,16 @@
         "testsPassed": 6,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 22 Nov 2026 05:45:39 GMT",
+          "date": "Sun, 29 Nov 2026 06:18:14 GMT",
           "server": "Apache",
-          "last-modified": "Fri, 20 Nov 2026 02:34:08 GMT",
-          "etag": "\"26f-660ac1420f226-gzip\"",
+          "last-modified": "Wed, 25 Nov 2026 15:52:02 GMT",
+          "etag": "\"26f-6611bced04f05-gzip\"",
           "accept-ranges": "bytes",
           "vary": "Accept-Encoding",
-          "content-length": "388",
+          "content-length": "390",
           "connection": "close",
           "content-type": "text/html",
-          "sozu-id": "01M80WKSZ3FRKJCXKER01AF7NX"
+          "sozu-id": "01M8JZ8GDX2GAH3H27TNAC7ZE3"
         }
       },
       "tests": {
@@ -144,8 +144,8 @@
         "email:1508416928",
         "email:2935680073"
       ],
-      "last_check_at": "2026-11-22T05:51:36Z",
-      "next_check_at": "2026-11-22T05:56:33Z",
+      "last_check_at": "2026-11-29T06:16:12Z",
+      "next_check_at": "2026-11-29T06:21:11Z",
       "created_at": "2025-02-22T14:52:23Z",
       "mute_until": null,
       "last_status": 200,
@@ -164,7 +164,7 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-11-22T05:41:40Z",
+        "tested_at": "2026-11-29T06:01:19Z",
         "expires_at": "2027-01-30T13:35:35Z",
         "valid": true,
         "error": null,
@@ -180,20 +180,20 @@
         }
       },
       "domain": {
-        "tested_at": "2026-11-21T09:34:30Z",
+        "tested_at": "2026-11-28T13:35:28Z",
         "expires_at": "2098-12-31T23:00:00Z",
-        "remaining_days": 26337,
+        "remaining_days": 26330,
         "source": "RDAP"
       },
       "metrics": {
         "apdex": 1,
         "timings": {
           "redirect": 0,
-          "namelookup": 30,
-          "connection": 19,
-          "handshake": 23,
-          "response": 24,
-          "total": 97
+          "namelookup": 18,
+          "connection": 18,
+          "handshake": 22,
+          "response": 23,
+          "total": 81
         }
       },
       "uptimeGrade": "A",
@@ -257,56 +257,16 @@
       "grade": "B"
     },
     "dependabot": {
-      "totalCount": 1,
-      "grade": "D",
+      "totalCount": 0,
+      "grade": "A",
       "repositories": [
         {
           "url": "https://github.com/betagouv/complements-alimentaires",
           "vulnerabilityAlerts": {
-            "totalCount": 1,
-            "nodes": [
-              {
-                "dismissedAt": null,
-                "createdAt": "2026-11-20T23:56:13Z",
-                "securityVulnerability": {
-                  "severity": "HIGH",
-                  "package": {
-                    "name": "svglib"
-                  },
-                  "advisory": {
-                    "identifiers": [
-                      {
-                        "type": "GHSA",
-                        "value": "GHSA-555j-qj3j-c8jv"
-                      },
-                      {
-                        "type": "CVE",
-                        "value": "CVE-2026-132275"
-                      }
-                    ],
-                    "references": [
-                      {
-                        "url": "https://github.com/deeplook/svglib/security/advisories/GHSA-555j-qj3j-c8jv"
-                      },
-                      {
-                        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132275"
-                      },
-                      {
-                        "url": "https://github.com/deeplook/svglib/commit/7380d3c3836940fd75f8e203fff80077b7d5a425"
-                      },
-                      {
-                        "url": "https://github.com/deeplook/svglib/releases/tag/v2.3.1"
-                      },
-                      {
-                        "url": "https://github.com/advisories/GHSA-555j-qj3j-c8jv"
-                      }
-                    ]
-                  }
-                }
-              }
-            ]
+            "totalCount": 0,
+            "nodes": []
           },
-          "grade": "D"
+          "grade": "A"
         }
       ]
     },
@@ -346,7 +306,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -354,7 +314,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "This 'for' statement has a redundant 'else' as no 'break' is present in the body."
                 },
@@ -401,7 +361,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -409,7 +369,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "Instantiating an exception, but not raising it, has no effect."
                 },
@@ -458,7 +418,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -466,7 +426,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "Instantiating an exception, but not raising it, has no effect."
                 },
@@ -516,7 +476,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -524,7 +484,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "First argument to super() should be EnrichedRichTextField."
                 },
@@ -572,7 +532,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -580,7 +540,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "First argument to super() should be MultipleChoiceField."
                 },
@@ -628,7 +588,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -636,7 +596,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "This assignment to 'response' is unnecessary as it is redefined before this value is used."
                 },
@@ -686,7 +646,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -694,7 +654,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "This assignment to 'response' is unnecessary as it is redefined before this value is used."
                 },
@@ -744,7 +704,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -752,7 +712,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "This assignment to 'response' is unnecessary as it is redefined before this value is used."
                 },
@@ -802,7 +762,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -810,7 +770,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "This assignment to 'response' is unnecessary as it is redefined before this value is used."
                 },
@@ -860,7 +820,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -868,7 +828,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "This assignment to 'response' is unnecessary as it is redefined before this value is used."
                 },
@@ -918,7 +878,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -926,7 +886,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "This assignment to 'request_status_filter' is unnecessary as it is redefined before this value is used."
                 },
@@ -975,7 +935,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -983,7 +943,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "File is opened but is not closed."
                 },
@@ -1030,7 +990,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -1038,7 +998,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "Base classes have conflicting values for attribute 'Meta': class Meta and class Meta."
                 },
@@ -1085,7 +1045,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -1093,7 +1053,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "Base classes have conflicting values for attribute 'Meta': class Meta and class Meta."
                 },
@@ -1140,7 +1100,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -1148,7 +1108,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "Base classes have conflicting values for attribute 'Meta': class Meta and class Meta."
                 },
@@ -1195,7 +1155,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -1203,7 +1163,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "Base classes have conflicting values for attribute 'Meta': class Meta and class Meta.\nBase classes have conflicting values for attribute 'Meta': class Meta and class Meta.\nBase classes have conflicting values for attribute 'Meta': class Meta and class Meta.\nBase classes have conflicting values for attribute 'Meta': class Meta and class Meta.\nBase classes have conflicting values for attribute 'Meta': class Meta and class Meta.\nBase classes have conflicting values for attribute 'Meta': class Meta and class Meta."
                 },
@@ -1250,7 +1210,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -1258,7 +1218,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "Base classes have conflicting values for attribute 'Meta': class Meta and class Meta."
                 },
@@ -1305,7 +1265,7 @@
               "tool": {
                 "name": "CodeQL",
                 "guid": null,
-                "version": "2.27.4"
+                "version": "2.27.6"
               },
               "most_recent_instance": {
                 "ref": "refs/heads/staging",
@@ -1313,7 +1273,7 @@
                 "environment": "{\"language\":\"python\"}",
                 "category": "/language:python",
                 "state": "open",
-                "commit_sha": "8f603c608a02dfc410b7c9493801a9d54d827941",
+                "commit_sha": "5f3c092baa17294b83da4dd8f57630738a711633",
                 "message": {
                   "text": "This log entry depends on a user-provided value."
                 },
@@ -3603,7 +3563,7 @@
       "cookies": [
         {
           "name": "X-Clever-Cloud-Sticky-Id",
-          "value": "qny10mk5t7se9gupbjeksw",
+          "value": "_zpgbsrktbujsz75z9jgcg",
           "domain": "compl-alim.beta.gouv.fr",
           "path": "/",
           "expires": -1,
@@ -3619,19 +3579,19 @@
       "headers": {
         "accept-ranges": "bytes",
         "content-encoding": "gzip",
-        "content-length": "388",
+        "content-length": "390",
         "content-type": "text/html",
-        "date": "Sun, 22 Nov 2026 05:45:54 GMT",
-        "etag": "\"26f-660ac1420f226-gzip\"",
-        "last-modified": "Fri, 20 Nov 2026 02:34:08 GMT",
+        "date": "Sun, 29 Nov 2026 06:18:29 GMT",
+        "etag": "\"26f-6611bced04f05-gzip\"",
+        "last-modified": "Wed, 25 Nov 2026 15:52:02 GMT",
         "server": "Apache",
-        "sozu-id": "01M80WM8ZBXFTX2GKSY4F17QGX",
+        "sozu-id": "01M8JZ8Z611Z51REQRRCT1GB2C",
         "vary": "Accept-Encoding"
       },
       "endpoints": [
         {
           "hostname": "compl-alim.beta.gouv.fr",
-          "ip": "91.208.207.184",
+          "ip": "91.208.207.168",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -3687,7 +3647,7 @@
         },
         {
           "hostname": "api.iconify.design",
-          "ip": "172.67.71.159",
+          "ip": "104.26.13.204",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -3814,8 +3774,8 @@
     "zap": {
       "@programName": "ZAP",
       "@version": "2.17.0",
-      "@generated": "Sun, 22 Nov 2026 05:43:32",
-      "created": "2026-11-22T05:43:32.059796704Z",
+      "@generated": "Sun, 29 Nov 2026 06:16:06",
+      "created": "2026-11-29T06:16:06.558364118Z",
       "insights": [
         {
           "level": "Low",
@@ -3911,7 +3871,7 @@
           "site": "https://compl-alim.beta.gouv.fr",
           "key": "insight.response.slow",
           "description": "Percentage of slow responses",
-          "statistic": "100"
+          "statistic": "43"
         }
       ],
       "site": [
@@ -5254,7 +5214,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://compl-alim.beta.gouv.fr",
-        "size": 809.311,
+        "size": 816.007,
         "nodes": 188,
         "requests": 17,
         "grade": "A",
@@ -5262,7 +5222,7 @@
         "ges": 1.34,
         "water": 2.01,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 05:41:52.211782",
+        "date": "2026-11-29 06:14:29.922027",
         "page_type": null
       }
     ],
@@ -5280,8 +5240,8 @@
       "nmapGrade": "B",
       "nmapOpenPortsCount": 7,
       "nmapOpenPortsGrade": "F",
-      "dependabotGrade": "D",
-      "dependabotCount": 1,
+      "dependabotGrade": "A",
+      "dependabotCount": 0,
       "codescanCount": 18,
       "codescanGrade": "F",
       "testsslExpireSoon": false,
@@ -5337,20 +5297,20 @@
         "testsQuantity": 10,
         "responseHeaders": {
           "content-language": "fr",
-          "content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' client.crisp.chat netdna.bootstrapcdn.com; object-src 'self' cellar-c2.services.clever-cloud.com; script-src 'self' stats.beta.gouv.fr 'unsafe-inline' client.crisp.chat; media-src 'self' cellar-c2.services.clever-cloud.com; font-src 'self' client.crisp.chat; frame-src 'self' ma-cantine.crisp.help documentation.ma-cantine.agriculture.gouv.fr ma-cantine-metabase.cleverapps.io; img-src 'self' cellar-c2.services.clever-cloud.com voxusagers.numerique.gouv.fr stats.beta.gouv.fr www.w3.org data: image.crisp.chat jedonnemonavis.numerique.gouv.fr; connect-src 'self' stats.beta.gouv.fr ws: geo.api.gouv.fr client.crisp.chat wss://client.relay.crisp.chat entreprise.data.gouv.fr plateforme.adresse.data.gouv.fr raw.githubusercontent.com/betagouv/ma-cantine/ api.iconify.design api-adresse.data.gouv.fr",
+          "content-security-policy": "connect-src 'self' stats.beta.gouv.fr ws: geo.api.gouv.fr client.crisp.chat wss://client.relay.crisp.chat entreprise.data.gouv.fr plateforme.adresse.data.gouv.fr raw.githubusercontent.com/betagouv/ma-cantine/ api.iconify.design api-adresse.data.gouv.fr; frame-src 'self' ma-cantine.crisp.help documentation.ma-cantine.agriculture.gouv.fr ma-cantine-metabase.cleverapps.io; img-src 'self' cellar-c2.services.clever-cloud.com voxusagers.numerique.gouv.fr stats.beta.gouv.fr www.w3.org data: image.crisp.chat jedonnemonavis.numerique.gouv.fr; style-src 'self' 'unsafe-inline' client.crisp.chat netdna.bootstrapcdn.com; script-src 'self' stats.beta.gouv.fr 'unsafe-inline' client.crisp.chat; default-src 'self'; media-src 'self' cellar-c2.services.clever-cloud.com; object-src 'self' cellar-c2.services.clever-cloud.com; font-src 'self' client.crisp.chat",
           "content-type": "text/html; charset=utf-8",
           "cross-origin-opener-policy": "same-origin",
-          "date": "Sun, 22 Nov 2026 05:45:36 GMT",
+          "date": "Sun, 29 Nov 2026 06:18:48 GMT",
           "referrer-policy": "same-origin",
           "set-cookie": [
-            "csrftoken=JUHS0rlDuissrj64YgrWTuNiyolfZhkL; expires=Sun, 21 Nov 2027 05:45:36 GMT; Max-Age=31449600; Path=/; SameSite=Lax"
+            "csrftoken=7ZcBHj6rJQd8eeboppHR0Nu84GSs5I2o; expires=Sun, 28 Nov 2027 06:18:48 GMT; Max-Age=31449600; Path=/; SameSite=Lax"
           ],
           "vary": "Cookie, Accept-Language",
           "x-content-type-options": "nosniff",
           "x-frame-options": "DENY",
           "connection": "close",
           "transfer-encoding": "chunked",
-          "sozu-id": "01M80WKQ2DZGGQFGEPGJ65C914"
+          "sozu-id": "01M8JZ9HDFKZGC777QZQ357YR5"
         }
       },
       "tests": {
@@ -5360,32 +5320,18 @@
           "result": "csp-implemented-with-unsafe-inline",
           "scoreModifier": -20,
           "data": {
-            "default-src": [
-              "'self'"
-            ],
-            "style-src": [
+            "connect-src": [
               "'self'",
-              "'unsafe-inline'",
+              "api-adresse.data.gouv.fr",
+              "api.iconify.design",
               "client.crisp.chat",
-              "netdna.bootstrapcdn.com"
-            ],
-            "object-src": [
-              "'self'",
-              "cellar-c2.services.clever-cloud.com"
-            ],
-            "script-src": [
-              "'self'",
-              "'unsafe-inline'",
-              "client.crisp.chat",
-              "stats.beta.gouv.fr"
-            ],
-            "media-src": [
-              "'self'",
-              "cellar-c2.services.clever-cloud.com"
-            ],
-            "font-src": [
-              "'self'",
-              "client.crisp.chat"
+              "entreprise.data.gouv.fr",
+              "geo.api.gouv.fr",
+              "plateforme.adresse.data.gouv.fr",
+              "raw.githubusercontent.com/betagouv/ma-cantine/",
+              "stats.beta.gouv.fr",
+              "ws:",
+              "wss://client.relay.crisp.chat"
             ],
             "frame-src": [
               "'self'",
@@ -5403,18 +5349,32 @@
               "voxusagers.numerique.gouv.fr",
               "www.w3.org"
             ],
-            "connect-src": [
+            "style-src": [
               "'self'",
-              "api-adresse.data.gouv.fr",
-              "api.iconify.design",
+              "'unsafe-inline'",
               "client.crisp.chat",
-              "entreprise.data.gouv.fr",
-              "geo.api.gouv.fr",
-              "plateforme.adresse.data.gouv.fr",
-              "raw.githubusercontent.com/betagouv/ma-cantine/",
-              "stats.beta.gouv.fr",
-              "ws:",
-              "wss://client.relay.crisp.chat"
+              "netdna.bootstrapcdn.com"
+            ],
+            "script-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "client.crisp.chat",
+              "stats.beta.gouv.fr"
+            ],
+            "default-src": [
+              "'self'"
+            ],
+            "media-src": [
+              "'self'",
+              "cellar-c2.services.clever-cloud.com"
+            ],
+            "object-src": [
+              "'self'",
+              "cellar-c2.services.clever-cloud.com"
+            ],
+            "font-src": [
+              "'self'",
+              "client.crisp.chat"
             ]
           },
           "http": true,
@@ -5442,7 +5402,7 @@
           "data": {
             "csrftoken": {
               "domain": "ma-cantine.agriculture.gouv.fr",
-              "expires": "2027-11-21T05:45:36.000Z",
+              "expires": "2027-11-28T06:18:48.000Z",
               "max-age": 31449600,
               "path": "/",
               "port": null,
@@ -5541,8 +5501,8 @@
         "email:1508416928",
         "email:2935680073"
       ],
-      "last_check_at": "2026-11-22T05:48:40Z",
-      "next_check_at": "2026-11-22T05:53:40Z",
+      "last_check_at": "2026-11-29T06:18:42Z",
+      "next_check_at": "2026-11-29T06:23:40Z",
       "created_at": "2025-02-22T14:54:14Z",
       "mute_until": null,
       "last_status": 200,
@@ -5561,7 +5521,7 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-11-22T05:03:53Z",
+        "tested_at": "2026-11-29T06:13:44Z",
         "expires_at": "2027-02-05T15:20:47Z",
         "valid": true,
         "error": null,
@@ -5577,20 +5537,20 @@
         }
       },
       "domain": {
-        "tested_at": "2026-11-21T09:34:30Z",
+        "tested_at": "2026-11-28T13:35:28Z",
         "expires_at": "2098-12-31T23:00:00Z",
-        "remaining_days": 26337,
+        "remaining_days": 26330,
         "source": "RDAP"
       },
       "metrics": {
         "apdex": 1,
         "timings": {
           "redirect": 0,
-          "namelookup": 55,
-          "connection": 22,
-          "handshake": 30,
-          "response": 29,
-          "total": 135
+          "namelookup": 40,
+          "connection": 20,
+          "handshake": 28,
+          "response": 26,
+          "total": 115
         }
       },
       "uptimeGrade": "A",
@@ -8712,12 +8672,12 @@
       ],
       "cookies": [
         {
-          "name": "_pk_id.78.3da8",
-          "value": "bae00eaa417a0db3.1795326353.",
+          "name": "_pk_ses.78.3da8",
+          "value": "1",
           "domain": "ma-cantine.agriculture.gouv.fr",
           "path": "/",
-          "expires": 1829281553,
-          "size": 42,
+          "expires": 1795934942,
+          "size": 16,
           "httpOnly": false,
           "secure": false,
           "session": false,
@@ -8728,10 +8688,10 @@
         },
         {
           "name": "csrftoken",
-          "value": "WwF2EY8WusI4yZfNbEfPJ7QTYJwet7fz",
+          "value": "kTVIXy854KNacg9Ov41pCThjF53S4v5D",
           "domain": "ma-cantine.agriculture.gouv.fr",
           "path": "/",
-          "expires": 1826775951.392866,
+          "expires": 1827382740.639255,
           "size": 41,
           "httpOnly": false,
           "secure": false,
@@ -8742,12 +8702,12 @@
           "sameParty": false
         },
         {
-          "name": "_pk_ses.78.3da8",
-          "value": "1",
+          "name": "_pk_id.78.3da8",
+          "value": "2910b3c4f8b87175.1795933142.",
           "domain": "ma-cantine.agriculture.gouv.fr",
           "path": "/",
-          "expires": 1795328153,
-          "size": 16,
+          "expires": 1829888342,
+          "size": 42,
           "httpOnly": false,
           "secure": false,
           "session": false,
@@ -8760,13 +8720,13 @@
       "headers": {
         "content-encoding": "gzip",
         "content-language": "fr",
-        "content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' client.crisp.chat netdna.bootstrapcdn.com; object-src 'self' cellar-c2.services.clever-cloud.com; script-src 'self' stats.beta.gouv.fr 'unsafe-inline' client.crisp.chat; media-src 'self' cellar-c2.services.clever-cloud.com; font-src 'self' client.crisp.chat; frame-src 'self' ma-cantine.crisp.help documentation.ma-cantine.agriculture.gouv.fr ma-cantine-metabase.cleverapps.io; img-src 'self' cellar-c2.services.clever-cloud.com voxusagers.numerique.gouv.fr stats.beta.gouv.fr www.w3.org data: image.crisp.chat jedonnemonavis.numerique.gouv.fr; connect-src 'self' stats.beta.gouv.fr ws: geo.api.gouv.fr client.crisp.chat wss://client.relay.crisp.chat entreprise.data.gouv.fr plateforme.adresse.data.gouv.fr raw.githubusercontent.com/betagouv/ma-cantine/ api.iconify.design api-adresse.data.gouv.fr",
+        "content-security-policy": "connect-src 'self' stats.beta.gouv.fr ws: geo.api.gouv.fr client.crisp.chat wss://client.relay.crisp.chat entreprise.data.gouv.fr plateforme.adresse.data.gouv.fr raw.githubusercontent.com/betagouv/ma-cantine/ api.iconify.design api-adresse.data.gouv.fr; frame-src 'self' ma-cantine.crisp.help documentation.ma-cantine.agriculture.gouv.fr ma-cantine-metabase.cleverapps.io; img-src 'self' cellar-c2.services.clever-cloud.com voxusagers.numerique.gouv.fr stats.beta.gouv.fr www.w3.org data: image.crisp.chat jedonnemonavis.numerique.gouv.fr; style-src 'self' 'unsafe-inline' client.crisp.chat netdna.bootstrapcdn.com; script-src 'self' stats.beta.gouv.fr 'unsafe-inline' client.crisp.chat; default-src 'self'; media-src 'self' cellar-c2.services.clever-cloud.com; object-src 'self' cellar-c2.services.clever-cloud.com; font-src 'self' client.crisp.chat",
         "content-type": "text/html; charset=utf-8",
         "cross-origin-opener-policy": "same-origin",
-        "date": "Sun, 22 Nov 2026 05:45:51 GMT",
+        "date": "Sun, 29 Nov 2026 06:19:00 GMT",
         "referrer-policy": "same-origin",
-        "set-cookie": "csrftoken=WwF2EY8WusI4yZfNbEfPJ7QTYJwet7fz; expires=Sun, 21 Nov 2027 05:45:51 GMT; Max-Age=31449600; Path=/; SameSite=Lax",
-        "sozu-id": "01M80WM5Z8ND5K4KZRBMWTT9Q7",
+        "set-cookie": "csrftoken=kTVIXy854KNacg9Ov41pCThjF53S4v5D; expires=Sun, 28 Nov 2027 06:19:00 GMT; Max-Age=31449600; Path=/; SameSite=Lax",
+        "sozu-id": "01M8JZ9XK5RST6WVKNM8GQWXKD",
         "vary": "Cookie, Accept-Language",
         "x-content-type-options": "nosniff",
         "x-frame-options": "DENY"
@@ -8774,7 +8734,7 @@
       "endpoints": [
         {
           "hostname": "ma-cantine.agriculture.gouv.fr",
-          "ip": "91.208.207.168",
+          "ip": "91.208.207.184",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -8854,8 +8814,8 @@
     "zap": {
       "@programName": "ZAP",
       "@version": "2.17.0",
-      "@generated": "Sun, 22 Nov 2026 05:43:30",
-      "created": "2026-11-22T05:43:30.866310219Z",
+      "@generated": "Sun, 29 Nov 2026 06:16:48",
+      "created": "2026-11-29T06:16:48.084016365Z",
       "insights": [
         {
           "level": "Low",
@@ -8863,15 +8823,15 @@
           "site": "",
           "key": "insight.log.warn",
           "description": "ZAP warnings logged - see the zap.log file for details",
-          "statistic": "1"
+          "statistic": "2"
         },
         {
-          "level": "Info",
-          "reason": "Informational",
-          "site": "",
-          "key": "insight.network.failure",
-          "description": "Percentage of network failures",
-          "statistic": "6"
+          "level": "Low",
+          "reason": "Exceeded High",
+          "site": "https://ma-cantine.agriculture.gouv.fr",
+          "key": "insight.response.slow",
+          "description": "Percentage of slow responses",
+          "statistic": "96"
         },
         {
           "level": "Info",
@@ -8879,7 +8839,23 @@
           "site": "https://ma-cantine.agriculture.gouv.fr",
           "key": "insight.code.2xx",
           "description": "Percentage of responses with status code 2xx",
-          "statistic": "100"
+          "statistic": "1"
+        },
+        {
+          "level": "Info",
+          "reason": "Informational",
+          "site": "https://ma-cantine.agriculture.gouv.fr",
+          "key": "insight.code.3xx",
+          "description": "Percentage of responses with status code 3xx",
+          "statistic": "99"
+        },
+        {
+          "level": "Info",
+          "reason": "Informational",
+          "site": "https://ma-cantine.agriculture.gouv.fr",
+          "key": "insight.endpoint.ctype.application/xml",
+          "description": "Percentage of endpoints with content type application/xml",
+          "statistic": "2"
         },
         {
           "level": "Info",
@@ -8887,7 +8863,7 @@
           "site": "https://ma-cantine.agriculture.gouv.fr",
           "key": "insight.endpoint.ctype.image/png",
           "description": "Percentage of endpoints with content type image/png",
-          "statistic": "14"
+          "statistic": "2"
         },
         {
           "level": "Info",
@@ -8895,7 +8871,7 @@
           "site": "https://ma-cantine.agriculture.gouv.fr",
           "key": "insight.endpoint.ctype.text/css",
           "description": "Percentage of endpoints with content type text/css",
-          "statistic": "42"
+          "statistic": "1"
         },
         {
           "level": "Info",
@@ -8903,7 +8879,7 @@
           "site": "https://ma-cantine.agriculture.gouv.fr",
           "key": "insight.endpoint.ctype.text/html",
           "description": "Percentage of endpoints with content type text/html",
-          "statistic": "14"
+          "statistic": "99"
         },
         {
           "level": "Info",
@@ -8911,7 +8887,7 @@
           "site": "https://ma-cantine.agriculture.gouv.fr",
           "key": "insight.endpoint.ctype.text/javascript",
           "description": "Percentage of endpoints with content type text/javascript",
-          "statistic": "14"
+          "statistic": "2"
         },
         {
           "level": "Info",
@@ -8919,7 +8895,7 @@
           "site": "https://ma-cantine.agriculture.gouv.fr",
           "key": "insight.endpoint.ctype.text/plain",
           "description": "Percentage of endpoints with content type text/plain",
-          "statistic": "14"
+          "statistic": "2"
         },
         {
           "level": "Info",
@@ -8935,15 +8911,7 @@
           "site": "https://ma-cantine.agriculture.gouv.fr",
           "key": "insight.endpoint.total",
           "description": "Count of total endpoints",
-          "statistic": "7"
-        },
-        {
-          "level": "Info",
-          "reason": "Informational",
-          "site": "https://ma-cantine.agriculture.gouv.fr",
-          "key": "insight.response.slow",
-          "description": "Percentage of slow responses",
-          "statistic": "88"
+          "statistic": "1577"
         }
       ],
       "site": [
@@ -10024,7 +9992,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://ma-cantine.agriculture.gouv.fr",
-        "size": 2431.733,
+        "size": 2406.667,
         "nodes": 565,
         "requests": 32,
         "grade": "C",
@@ -10032,7 +10000,7 @@
         "ges": 1.82,
         "water": 2.73,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 05:41:51.544305",
+        "date": "2026-11-29 06:14:28.707768",
         "page_type": "website"
       }
     ],
@@ -10297,11 +10265,11 @@
         "testsPassed": 6,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 22 Nov 2026 05:45:32 GMT",
+          "date": "Sun, 29 Nov 2026 06:18:04 GMT",
           "content-type": "text/html; charset=UTF-8",
           "transfer-encoding": "chunked",
           "connection": "close",
-          "x-request-id": "7ba5a82d-6f13-4f3f-ae75-766d46fe92cf",
+          "x-request-id": "5df8670d-2ab1-49f7-832a-b449d56be63b",
           "vary": "Accept-Encoding",
           "link": "<https://maestro.beta.gouv.fr/wp-json/>; rel=\"https://api.w.org/\", <https://maestro.beta.gouv.fr/wp-json/wp/v2/pages/7>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://maestro.beta.gouv.fr/>; rel=shortlink",
           "strict-transport-security": "max-age=31536000"
@@ -10412,7 +10380,7 @@
       "uptime": 100,
       "down": false,
       "down_since": null,
-      "up_since": "2026-11-21T19:47:43Z",
+      "up_since": "2026-11-28T12:27:02Z",
       "error": null,
       "period": 300,
       "string_match": "",
@@ -10421,8 +10389,8 @@
       "recipients": [
         "email:1508416928"
       ],
-      "last_check_at": "2026-11-22T05:49:35Z",
-      "next_check_at": "2026-11-22T05:54:33Z",
+      "last_check_at": "2026-11-29T06:17:00Z",
+      "next_check_at": "2026-11-29T06:21:58Z",
       "created_at": "2025-02-22T14:55:53Z",
       "mute_until": null,
       "last_status": 200,
@@ -10441,7 +10409,7 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-11-22T05:44:37Z",
+        "tested_at": "2026-11-29T05:47:08Z",
         "expires_at": "2027-02-16T15:48:37Z",
         "valid": true,
         "error": null,
@@ -10457,20 +10425,20 @@
         }
       },
       "domain": {
-        "tested_at": "2026-11-21T09:34:30Z",
+        "tested_at": "2026-11-28T13:35:28Z",
         "expires_at": "2098-12-31T23:00:00Z",
-        "remaining_days": 26337,
+        "remaining_days": 26330,
         "source": "RDAP"
       },
       "metrics": {
-        "apdex": 0.996,
+        "apdex": 1,
         "timings": {
           "redirect": 0,
           "namelookup": 21,
-          "connection": 961,
-          "handshake": 24,
-          "response": 226,
-          "total": 1231
+          "connection": 590,
+          "handshake": 25,
+          "response": 235,
+          "total": 871
         }
       },
       "uptimeGrade": "A",
@@ -15106,15 +15074,7 @@
         },
         {
           "type": "unknown",
-          "url": "https://maestro-wordpress.s3.fr-par.scw.cloud/uploads/2026/08/Images-Maestro-uai-2121x1591.jpg"
-        },
-        {
-          "type": "unknown",
-          "url": "https://maestro-wordpress.s3.fr-par.scw.cloud/uploads/2026/07/Comprendre-les-PSPC-DGAL-e1783954430200-uai-1728x1296.jpg"
-        },
-        {
-          "type": "unknown",
-          "url": "https://maestro-wordpress.s3.fr-par.scw.cloud/uploads/2026/08/Organiser-deploiement-uai-1885x1414.jpg"
+          "url": "https://maestro-wordpress.s3.fr-par.scw.cloud/uploads/2026/08/Pourquoi-comprendre-le-probleme-uai-1885x1414.jpg"
         },
         {
           "type": "unknown",
@@ -15122,7 +15082,11 @@
         },
         {
           "type": "unknown",
-          "url": "https://maestro-wordpress.s3.fr-par.scw.cloud/uploads/2026/08/Pourquoi-comprendre-le-probleme-uai-1885x1414.jpg"
+          "url": "https://maestro-wordpress.s3.fr-par.scw.cloud/uploads/2026/08/prelevements-alimentaires-uai-1885x1414.jpg"
+        },
+        {
+          "type": "unknown",
+          "url": "https://maestro-wordpress.s3.fr-par.scw.cloud/uploads/2026/07/Comprendre-les-PSPC-DGAL-e1783954430200-uai-1728x1296.jpg"
         },
         {
           "type": "unknown",
@@ -15138,7 +15102,11 @@
         },
         {
           "type": "unknown",
-          "url": "https://maestro-wordpress.s3.fr-par.scw.cloud/uploads/2026/08/prelevements-alimentaires-uai-1885x1414.jpg"
+          "url": "https://maestro-wordpress.s3.fr-par.scw.cloud/uploads/2026/08/Organiser-deploiement-uai-1885x1414.jpg"
+        },
+        {
+          "type": "unknown",
+          "url": "https://maestro-wordpress.s3.fr-par.scw.cloud/uploads/2026/08/Images-Maestro-uai-2121x1591.jpg"
         },
         {
           "type": "unknown",
@@ -15178,7 +15146,7 @@
         },
         {
           "type": "google",
-          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeB-dorAAAAAGcEoFLh1sBNun2uZGpgie7UqBY9&co=aHR0cHM6Ly9tYWVzdHJvLmJldGEuZ291di5mcjo0NDM.&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=jdejeh6u9520",
+          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeB-dorAAAAAGcEoFLh1sBNun2uZGpgie7UqBY9&co=aHR0cHM6Ly9tYWVzdHJvLmJldGEuZ291di5mcjo0NDM.&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=i2szzymloiqw",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -15265,16 +15233,16 @@
       "headers": {
         "content-encoding": "gzip",
         "content-type": "text/html; charset=UTF-8",
-        "date": "Sun, 22 Nov 2026 05:45:47 GMT",
+        "date": "Sun, 29 Nov 2026 06:18:18 GMT",
         "link": "<https://maestro.beta.gouv.fr/wp-json/>; rel=\"https://api.w.org/\"\n<https://maestro.beta.gouv.fr/wp-json/wp/v2/pages/7>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\"\n<https://maestro.beta.gouv.fr/>; rel=shortlink",
         "strict-transport-security": "max-age=31536000",
         "vary": "Accept-Encoding",
-        "x-request-id": "b04071cc-4075-48a4-936d-3df5fc194d31"
+        "x-request-id": "bd1b34c5-1ab2-4b60-b991-c5d9e44e9828"
       },
       "endpoints": [
         {
           "hostname": "maestro.beta.gouv.fr",
-          "ip": "80.247.12.255",
+          "ip": "185.21.194.105",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -15330,7 +15298,7 @@
         },
         {
           "hostname": "maestro-wordpress.s3.fr-par.scw.cloud",
-          "ip": "51.159.217.100",
+          "ip": "51.159.68.114",
           "geoip": {
             "city": {
               "geoname_id": 2988507,
@@ -15428,7 +15396,7 @@
         },
         {
           "hostname": "www.google.com",
-          "ip": "142.251.156.119",
+          "ip": "142.251.151.119",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -15482,7 +15450,7 @@
         },
         {
           "hostname": "www.gstatic.com",
-          "ip": "142.251.155.120",
+          "ip": "142.251.151.120",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -15536,7 +15504,7 @@
         },
         {
           "hostname": "fonts.gstatic.com",
-          "ip": "142.251.179.94",
+          "ip": "142.251.186.94",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -15975,8 +15943,8 @@
     "zap": {
       "@programName": "ZAP",
       "@version": "2.17.0",
-      "@generated": "Sun, 22 Nov 2026 05:43:25",
-      "created": "2026-11-22T05:43:25.162503851Z",
+      "@generated": "Sun, 29 Nov 2026 06:16:01",
+      "created": "2026-11-29T06:16:01.344007292Z",
       "insights": [
         {
           "level": "Low",
@@ -16096,7 +16064,7 @@
           "site": "https://maestro.beta.gouv.fr",
           "key": "insight.response.slow",
           "description": "Percentage of slow responses",
-          "statistic": "89"
+          "statistic": "91"
         }
       ],
       "site": [
@@ -16500,28 +16468,19 @@
     "declaration-rgpd": [
       {
         "slug": "ml",
-        "mention": "Mentions légales",
-        "maxScore": 4,
+        "mention": null,
+        "maxScore": 0,
         "score": 0,
-        "missingWords": [
-          "directeur (ou) directrice",
-          "publication",
-          "hébergeur (ou) hébergement (ou) hebergeur (ou) hebergement",
-          "éditeur (ou) édité par (ou) editeur (ou) edité par"
-        ],
-        "missingTrackers": [],
-        "declarationUrl": "https://maestro.beta.gouv.fr/mentions-legales/"
+        "missingWords": [],
+        "missingTrackers": []
       },
       {
         "slug": "pc",
-        "mention": "Confidentialité",
-        "maxScore": 6,
-        "score": 5,
+        "mention": null,
+        "maxScore": 0,
+        "score": 0,
         "missingWords": [],
-        "missingTrackers": [
-          "googlefonts"
-        ],
-        "declarationUrl": "https://maestro.beta.gouv.fr/politique-de-confidentialite/"
+        "missingTrackers": []
       }
     ],
     "betagouv": {
@@ -16587,7 +16546,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://maestro.beta.gouv.fr",
-        "size": 6499.727,
+        "size": 6501.049,
         "nodes": 1065,
         "requests": 47,
         "grade": "E",
@@ -16595,7 +16554,7 @@
         "ges": 2.24,
         "water": 3.36,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 05:41:46.346314",
+        "date": "2026-11-29 06:14:34.227122",
         "page_type": "website"
       }
     ],
@@ -16606,7 +16565,7 @@
     "summary": {
       "404": 10,
       "httpGrade": "C-",
-      "apdex": 0.996,
+      "apdex": 1,
       "apdexGrade": "A",
       "uptime": 100,
       "uptimeGrade": "A",
@@ -16640,8 +16599,8 @@
       "githubRepositoryGrade": "A",
       "budgetPageGrade": "B",
       "declaration-a11y": "A",
-      "declaration-rgpd-ml": "D",
-      "declaration-rgpd-pc": "D",
+      "declaration-rgpd-ml": "F",
+      "declaration-rgpd-pc": "F",
       "ecoindexGrade": "E",
       "dsfrGrade": "F"
     }
@@ -16669,11 +16628,11 @@
         "testsPassed": 10,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 22 Nov 2026 05:58:11 GMT",
+          "date": "Sun, 29 Nov 2026 06:25:42 GMT",
           "content-type": "text/html; charset=utf-8",
           "transfer-encoding": "chunked",
           "connection": "close",
-          "x-request-id": "282538ee-e05d-46b3-9c58-dd7bffd10747",
+          "x-request-id": "04a7c368-ea84-4d15-9b74-888419e6c17e",
           "content-security-policy": "default-src 'none';base-uri 'self';font-src 'self' data:;form-action 'self';frame-ancestors 'self';img-src 'self' https://stats.beta.gouv.fr https://jedonnemonavis.numerique.gouv.fr https://s3.fr-par.scw.cloud data:;object-src 'self';script-src 'self' https://stats.beta.gouv.fr;script-src-attr 'none';style-src 'self' 'unsafe-inline';upgrade-insecure-requests;frame-src;media-src 'self';connect-src 'self' https://stats.beta.gouv.fr https://sentry.incubateur.net https://openmaptiles.data.gouv.fr https://openmaptiles.geo.data.gouv.fr https://openmaptiles.github.io https://data.geopf.fr https://s3.fr-par.scw.cloud;worker-src 'self' blob:;manifest-src 'self'",
           "cross-origin-opener-policy": "same-origin",
           "cross-origin-resource-policy": "same-origin",
@@ -16689,8 +16648,8 @@
           "vary": "Origin",
           "access-control-allow-credentials": "true",
           "x-ratelimit-limit": "10000",
-          "x-ratelimit-remaining": "9999",
-          "x-ratelimit-reset": "1795327392",
+          "x-ratelimit-remaining": "9848",
+          "x-ratelimit-reset": "1795933550",
           "cache-control": "public, max-age=0",
           "last-modified": "Wed, 18 Nov 2026 13:34:35 GMT",
           "etag": "W/\"985-1a1eeddc9f8\""
@@ -16881,8 +16840,8 @@
       "recipients": [
         "email:1508416928"
       ],
-      "last_check_at": "2026-11-22T06:05:11Z",
-      "next_check_at": "2026-11-22T06:10:08Z",
+      "last_check_at": "2026-11-29T06:26:19Z",
+      "next_check_at": "2026-11-29T06:31:18Z",
       "created_at": "2025-02-25T09:20:56Z",
       "mute_until": null,
       "last_status": 200,
@@ -16901,7 +16860,7 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-11-22T05:40:20Z",
+        "tested_at": "2026-11-29T06:01:29Z",
         "expires_at": "2027-02-18T12:44:48Z",
         "valid": true,
         "error": null,
@@ -16917,9 +16876,9 @@
         }
       },
       "domain": {
-        "tested_at": "2026-11-21T09:34:30Z",
+        "tested_at": "2026-11-28T13:35:28Z",
         "expires_at": "2098-12-31T23:00:00Z",
-        "remaining_days": 26337,
+        "remaining_days": 26330,
         "source": "RDAP"
       },
       "metrics": {
@@ -16927,10 +16886,10 @@
         "timings": {
           "redirect": 0,
           "namelookup": 12,
-          "connection": 24,
-          "handshake": 28,
-          "response": 33,
-          "total": 97
+          "connection": 25,
+          "handshake": 29,
+          "response": 28,
+          "total": 94
         }
       },
       "uptimeGrade": "A",
@@ -21731,7 +21690,7 @@
         "content-type": "text/html; charset=utf-8",
         "cross-origin-opener-policy": "same-origin",
         "cross-origin-resource-policy": "same-origin",
-        "date": "Sun, 22 Nov 2026 05:58:26 GMT",
+        "date": "Sun, 29 Nov 2026 06:25:59 GMT",
         "etag": "W/\"985-1a1eeddc9f8\"",
         "last-modified": "Wed, 18 Nov 2026 13:34:35 GMT",
         "origin-agent-cluster": "?1",
@@ -21744,15 +21703,15 @@
         "x-frame-options": "SAMEORIGIN",
         "x-permitted-cross-domain-policies": "none",
         "x-ratelimit-limit": "10000",
-        "x-ratelimit-remaining": "9996",
-        "x-ratelimit-reset": "1795327392",
-        "x-request-id": "1aecf1f1-58e5-44ee-8b92-0c5f3887827d",
+        "x-ratelimit-remaining": "9999",
+        "x-ratelimit-reset": "1795933860",
+        "x-request-id": "481cbe77-e432-41b1-afed-2f3537f6b584",
         "x-xss-protection": "0"
       },
       "endpoints": [
         {
           "hostname": "app.maestro.beta.gouv.fr",
-          "ip": "80.247.12.255",
+          "ip": "185.21.194.105",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -21945,8 +21904,8 @@
     "zap": {
       "@programName": "ZAP",
       "@version": "2.17.0",
-      "@generated": "Sun, 22 Nov 2026 05:56:01",
-      "created": "2026-11-22T05:56:01.677176600Z",
+      "@generated": "Sun, 29 Nov 2026 06:23:31",
+      "created": "2026-11-29T06:23:31.631024761Z",
       "insights": [
         {
           "level": "Low",
@@ -22050,7 +22009,7 @@
           "site": "https://app.maestro.beta.gouv.fr",
           "key": "insight.response.slow",
           "description": "Percentage of slow responses",
-          "statistic": "100"
+          "statistic": "22"
         }
       ],
       "site": [
@@ -22773,7 +22732,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://app.maestro.beta.gouv.fr",
-        "size": 1922.788,
+        "size": 1922.417,
         "nodes": 127,
         "requests": 22,
         "grade": "B",
@@ -22781,7 +22740,7 @@
         "ges": 1.42,
         "water": 2.13,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 05:53:54.368045",
+        "date": "2026-11-29 06:21:29.481615",
         "page_type": null
       }
     ],
@@ -22865,14 +22824,14 @@
           "permissions-policy": "camera=(), microphone=(), geolocation=(), interest-cohort=()",
           "cache-control": "no-store",
           "accept-ranges": "bytes",
-          "last-modified": "Thu, 19 Nov 2026 12:53:05 GMT",
-          "etag": "W/\"5be-1a1f3de2903\"",
+          "last-modified": "Thu, 26 Nov 2026 10:59:58 GMT",
+          "etag": "W/\"5be-1a217831f6a\"",
           "content-type": "text/html; charset=UTF-8",
           "vary": "Accept-Encoding",
-          "date": "Sun, 22 Nov 2026 05:58:17 GMT",
+          "date": "Sun, 29 Nov 2026 06:26:01 GMT",
           "connection": "close",
           "transfer-encoding": "chunked",
-          "sozu-id": "01M80XAYX0428D4NGKRD566PY8"
+          "sozu-id": "01M8JZPRQRS3A4TZXYEMZPHQVP"
         }
       },
       "tests": {
@@ -23048,8 +23007,8 @@
       "recipients": [
         "email:1508416928"
       ],
-      "last_check_at": "2026-11-22T06:10:01Z",
-      "next_check_at": "2026-11-22T06:14:58Z",
+      "last_check_at": "2026-11-29T06:24:13Z",
+      "next_check_at": "2026-11-29T06:29:11Z",
       "created_at": "2025-02-22T14:56:48Z",
       "mute_until": null,
       "last_status": 200,
@@ -23068,7 +23027,7 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-11-22T05:55:04Z",
+        "tested_at": "2026-11-29T06:14:16Z",
         "expires_at": "2027-02-12T06:31:12Z",
         "valid": true,
         "error": null,
@@ -23084,20 +23043,20 @@
         }
       },
       "domain": {
-        "tested_at": "2026-11-21T09:34:30Z",
+        "tested_at": "2026-11-28T13:35:28Z",
         "expires_at": "2098-12-31T23:00:00Z",
-        "remaining_days": 26337,
+        "remaining_days": 26330,
         "source": "RDAP"
       },
       "metrics": {
         "apdex": 1,
         "timings": {
           "redirect": 0,
-          "namelookup": 26,
-          "connection": 20,
-          "handshake": 24,
-          "response": 30,
-          "total": 101
+          "namelookup": 23,
+          "connection": 23,
+          "handshake": 26,
+          "response": 26,
+          "total": 98
         }
       },
       "uptimeGrade": "A",
@@ -23106,7 +23065,7 @@
     "nmap": {
       "host": "zacharie.beta.gouv.fr",
       "protocol": "tcp",
-      "closed_ports": "983",
+      "closed_ports": "984",
       "open_ports": [
         {
           "service": {
@@ -23153,13 +23112,6 @@
         },
         {
           "service": {
-            "name": "mmcc",
-            "id": "5050",
-            "vulnerabilities": []
-          }
-        },
-        {
-          "service": {
             "name": "ssh",
             "product": "FortiSSH",
             "id": "5100",
@@ -23182,15 +23134,15 @@
         },
         {
           "service": {
-            "name": "vnc-http-1",
-            "id": "5801",
+            "name": "activesync",
+            "id": "5679",
             "vulnerabilities": []
           }
         },
         {
           "service": {
-            "name": "tcpwrapped",
-            "id": "5902",
+            "name": "vnc-http-1",
+            "id": "5801",
             "vulnerabilities": []
           }
         },
@@ -23200,7 +23152,14 @@
             "product": "nginx",
             "id": "5907",
             "version": "1.31.8",
-            "vulnerabilities": []
+            "vulnerabilities": [
+              {
+                "is_exploit": "false",
+                "cvss": "6.9",
+                "type": "nginx",
+                "id": "NGINX:CVE-2026-132779"
+              }
+            ]
           }
         },
         {
@@ -23232,17 +23191,74 @@
           }
         }
       ],
-      "grade": "B"
+      "grade": "C"
     },
     "dependabot": {
-      "totalCount": 3,
+      "totalCount": 2,
       "grade": "D",
       "repositories": [
         {
           "url": "https://github.com/betagouv/zacharie",
           "vulnerabilityAlerts": {
-            "totalCount": 3,
+            "totalCount": 2,
             "nodes": [
+              {
+                "dismissedAt": null,
+                "createdAt": "2026-05-25T11:38:26Z",
+                "securityVulnerability": {
+                  "severity": "MODERATE",
+                  "package": {
+                    "name": "uuid"
+                  },
+                  "advisory": {
+                    "identifiers": [
+                      {
+                        "type": "GHSA",
+                        "value": "GHSA-w5hq-g745-h8pq"
+                      },
+                      {
+                        "type": "CVE",
+                        "value": "CVE-2026-41907"
+                      }
+                    ],
+                    "references": [
+                      {
+                        "url": "https://github.com/uuidjs/uuid/security/advisories/GHSA-w5hq-g745-h8pq"
+                      },
+                      {
+                        "url": "https://github.com/uuidjs/uuid/commit/3d2c5b0342f0fcb52a5ac681c3d47c13e7444b34"
+                      },
+                      {
+                        "url": "https://github.com/uuidjs/uuid/releases/tag/v14.0.0"
+                      },
+                      {
+                        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41907"
+                      },
+                      {
+                        "url": "https://github.com/uuidjs/uuid/commit/32389c887c9e75f90442ee4cc95bbab0c4e8346e"
+                      },
+                      {
+                        "url": "https://github.com/uuidjs/uuid/commit/3d61d6ac1f782cf6b1dd8661c60f11722cd49a0d"
+                      },
+                      {
+                        "url": "https://github.com/uuidjs/uuid/commit/9d27ddf7046ce496ef39569ff84d948eeff9cb2a"
+                      },
+                      {
+                        "url": "https://github.com/uuidjs/uuid/releases/tag/v11.1.1"
+                      },
+                      {
+                        "url": "https://github.com/uuidjs/uuid/releases/tag/v12.0.1"
+                      },
+                      {
+                        "url": "https://github.com/uuidjs/uuid/releases/tag/v13.0.1"
+                      },
+                      {
+                        "url": "https://github.com/advisories/GHSA-w5hq-g745-h8pq"
+                      }
+                    ]
+                  }
+                }
+              },
               {
                 "dismissedAt": null,
                 "createdAt": "2026-10-26T10:46:07Z",
@@ -23287,93 +23303,6 @@
                     ]
                   }
                 }
-              },
-              {
-                "dismissedAt": null,
-                "createdAt": "2026-10-26T10:46:07Z",
-                "securityVulnerability": {
-                  "severity": "HIGH",
-                  "package": {
-                    "name": "body-parser"
-                  },
-                  "advisory": {
-                    "identifiers": [
-                      {
-                        "type": "GHSA",
-                        "value": "GHSA-27r3-jxmh-p828"
-                      },
-                      {
-                        "type": "CVE",
-                        "value": "CVE-2026-111181"
-                      }
-                    ],
-                    "references": [
-                      {
-                        "url": "https://github.com/expressjs/body-parser/security/advisories/GHSA-27r3-jxmh-p828"
-                      },
-                      {
-                        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111181"
-                      },
-                      {
-                        "url": "https://github.com/expressjs/body-parser/commit/1260c3845f54502a05a87594f09a334786bb34d7"
-                      },
-                      {
-                        "url": "https://github.com/expressjs/body-parser/commit/f7075eae3a84c3473ab4bf0a777da28db208e916"
-                      },
-                      {
-                        "url": "https://cna.openjsf.org/security-advisories.html"
-                      },
-                      {
-                        "url": "https://github.com/expressjs/body-parser/releases/tag/1.20.9"
-                      },
-                      {
-                        "url": "https://github.com/expressjs/body-parser/releases/tag/v2.4.0"
-                      },
-                      {
-                        "url": "https://github.com/advisories/GHSA-27r3-jxmh-p828"
-                      }
-                    ]
-                  }
-                }
-              },
-              {
-                "dismissedAt": null,
-                "createdAt": "2026-10-30T14:15:12Z",
-                "securityVulnerability": {
-                  "severity": "MODERATE",
-                  "package": {
-                    "name": "qs"
-                  },
-                  "advisory": {
-                    "identifiers": [
-                      {
-                        "type": "GHSA",
-                        "value": "GHSA-6pq8-jhm2-2vcw"
-                      },
-                      {
-                        "type": "CVE",
-                        "value": "CVE-2026-110816"
-                      }
-                    ],
-                    "references": [
-                      {
-                        "url": "https://github.com/ljharb/qs/security/advisories/GHSA-6pq8-jhm2-2vcw"
-                      },
-                      {
-                        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110816"
-                      },
-                      {
-                        "url": "https://github.com/ljharb/qs/commit/a952e7519338ef0cfb25694a2988848f93333727"
-                      },
-                      {
-                        "url": "https://github.com/ljharb/qs/releases/tag/v6.16.1"
-                      },
-                      {
-                        "url": "https://github.com/advisories/GHSA-6pq8-jhm2-2vcw"
-                      }
-                    ]
-                  }
-                }
               }
             ]
           },
@@ -23401,7 +23330,7 @@
           "value": "1",
           "domain": "zacharie.beta.gouv.fr",
           "path": "/",
-          "expires": 1795328912,
+          "expires": 1795935379,
           "size": 17,
           "httpOnly": false,
           "secure": true,
@@ -23413,10 +23342,10 @@
         },
         {
           "name": "_pk_id.139.afc7",
-          "value": "4f2498dfd438e5fb.1795327113.",
+          "value": "d21fbc3e7c813e64.1795933580.",
           "domain": "zacharie.beta.gouv.fr",
           "path": "/",
-          "expires": 1829282313,
+          "expires": 1829888780,
           "size": 43,
           "httpOnly": false,
           "secure": true,
@@ -23436,13 +23365,13 @@
         "content-type": "text/html; charset=UTF-8",
         "cross-origin-opener-policy": "same-origin",
         "cross-origin-resource-policy": "same-origin",
-        "date": "Sun, 22 Nov 2026 05:58:30 GMT",
-        "etag": "W/\"5be-1a1f3de2903\"",
+        "date": "Sun, 29 Nov 2026 06:26:17 GMT",
+        "etag": "W/\"5be-1a217831f6a\"",
         "keep-alive": "timeout=5",
-        "last-modified": "Thu, 19 Nov 2026 12:53:05 GMT",
+        "last-modified": "Thu, 26 Nov 2026 10:59:58 GMT",
         "permissions-policy": "camera=(), microphone=(), geolocation=(), interest-cohort=()",
         "referrer-policy": "strict-origin-when-cross-origin",
-        "sozu-id": "01M80XBBFTYNHZ8X27JB7E35M5",
+        "sozu-id": "01M8JZQ7QVBFG575GTNDHAZ4NR",
         "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
         "transfer-encoding": "chunked",
         "vary": "Accept-Encoding",
@@ -23452,7 +23381,7 @@
       "endpoints": [
         {
           "hostname": "zacharie.beta.gouv.fr",
-          "ip": "91.208.207.217",
+          "ip": "91.208.207.214",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -23597,8 +23526,8 @@
     "zap": {
       "@programName": "ZAP",
       "@version": "2.17.0",
-      "@generated": "Sun, 22 Nov 2026 05:56:14",
-      "created": "2026-11-22T05:56:14.807184530Z",
+      "@generated": "Sun, 29 Nov 2026 06:23:53",
+      "created": "2026-11-29T06:23:53.882603662Z",
       "insights": [
         {
           "level": "Low",
@@ -23686,7 +23615,7 @@
           "site": "https://zacharie.beta.gouv.fr",
           "key": "insight.response.slow",
           "description": "Percentage of slow responses",
-          "statistic": "12"
+          "statistic": "100"
         }
       ],
       "site": [
@@ -24801,15 +24730,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://zacharie.beta.gouv.fr",
-        "size": 5057.007,
-        "nodes": 268,
-        "requests": 29,
+        "size": 5069.334,
+        "nodes": 270,
+        "requests": 30,
         "grade": "C",
         "score": 68,
         "ges": 1.64,
         "water": 2.46,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 05:54:39.673383",
+        "date": "2026-11-29 06:21:58.826141",
         "page_type": null
       }
     ],
@@ -24824,11 +24753,11 @@
       "apdexGrade": "A",
       "uptime": 100,
       "uptimeGrade": "A",
-      "nmapGrade": "B",
-      "nmapOpenPortsCount": 17,
+      "nmapGrade": "C",
+      "nmapOpenPortsCount": 16,
       "nmapOpenPortsGrade": "F",
       "dependabotGrade": "D",
-      "dependabotCount": 3,
+      "dependabotCount": 2,
       "codescanCount": 0,
       "codescanGrade": "A",
       "cookiesGrade": "B",
@@ -24858,160 +24787,7 @@
     }
   },
   {
-    "404": [
-      {
-        "url": {
-          "protocol": "https:",
-          "slashes": true,
-          "auth": null,
-          "host": "beta.gouv.fr",
-          "port": null,
-          "hostname": "beta.gouv.fr",
-          "hash": null,
-          "search": null,
-          "query": null,
-          "pathname": "/$%7Bstartup.url%7D",
-          "path": "/$%7Bstartup.url%7D",
-          "href": "https://beta.gouv.fr/$%7Bstartup.url%7D"
-        },
-        "link": "https://beta.gouv.fr/$%7Bstartup.url%7D",
-        "line": "https://beta.gouv.fr/$%7Bstartup.url%7D",
-        "broken": true
-      },
-      {
-        "url": {
-          "protocol": "https:",
-          "slashes": true,
-          "auth": null,
-          "host": "beta.gouv.fr",
-          "port": null,
-          "hostname": "beta.gouv.fr",
-          "hash": null,
-          "search": null,
-          "query": null,
-          "pathname": "/incubateurs/preincubation.html",
-          "path": "/incubateurs/preincubation.html",
-          "href": "https://beta.gouv.fr/incubateurs/preincubation.html"
-        },
-        "link": "https://beta.gouv.fr/incubateurs/preincubation.html",
-        "line": "https://beta.gouv.fr/incubateurs/preincubation.html",
-        "broken": true
-      },
-      {
-        "url": {
-          "protocol": "https:",
-          "slashes": true,
-          "auth": null,
-          "host": "beta.gouv.fr",
-          "port": null,
-          "hostname": "beta.gouv.fr",
-          "hash": null,
-          "search": null,
-          "query": null,
-          "pathname": "/$%7Bincubator.url%7D",
-          "path": "/$%7Bincubator.url%7D",
-          "href": "https://beta.gouv.fr/$%7Bincubator.url%7D"
-        },
-        "link": "https://beta.gouv.fr/$%7Bincubator.url%7D",
-        "line": "https://beta.gouv.fr/$%7Bincubator.url%7D",
-        "broken": true
-      },
-      {
-        "url": {
-          "protocol": "https:",
-          "slashes": true,
-          "auth": null,
-          "host": "beta.gouv.fr",
-          "port": null,
-          "hostname": "beta.gouv.fr",
-          "hash": null,
-          "search": null,
-          "query": null,
-          "pathname": "/fast/",
-          "path": "/fast/",
-          "href": "https://beta.gouv.fr/fast/"
-        },
-        "link": "https://beta.gouv.fr/fast/",
-        "line": "https://beta.gouv.fr/fast/",
-        "broken": true
-      },
-      {
-        "url": {
-          "protocol": "https:",
-          "slashes": true,
-          "auth": null,
-          "host": "beta.gouv.fr",
-          "port": null,
-          "hostname": "beta.gouv.fr",
-          "hash": null,
-          "search": null,
-          "query": null,
-          "pathname": "/startups/itou.html",
-          "path": "/startups/itou.html",
-          "href": "https://beta.gouv.fr/startups/itou.html"
-        },
-        "link": "https://beta.gouv.fr/startups/itou.html",
-        "line": "https://beta.gouv.fr/startups/itou.html",
-        "broken": true
-      },
-      {
-        "url": {
-          "protocol": "https:",
-          "slashes": true,
-          "auth": null,
-          "host": "beta.gouv.fr",
-          "port": null,
-          "hostname": "beta.gouv.fr",
-          "hash": null,
-          "search": null,
-          "query": null,
-          "pathname": "/$%7Bpage.url%7D",
-          "path": "/$%7Bpage.url%7D",
-          "href": "https://beta.gouv.fr/$%7Bpage.url%7D"
-        },
-        "link": "https://beta.gouv.fr/$%7Bpage.url%7D",
-        "line": "https://beta.gouv.fr/$%7Bpage.url%7D",
-        "broken": true
-      },
-      {
-        "url": {
-          "protocol": "https:",
-          "slashes": true,
-          "auth": null,
-          "host": "beta.gouv.fr",
-          "port": null,
-          "hostname": "beta.gouv.fr",
-          "hash": null,
-          "search": null,
-          "query": null,
-          "pathname": "/startups/mes.aides.html",
-          "path": "/startups/mes.aides.html",
-          "href": "https://beta.gouv.fr/startups/mes.aides.html"
-        },
-        "link": "https://beta.gouv.fr/startups/mes.aides.html",
-        "line": "https://beta.gouv.fr/startups/mes.aides.html",
-        "broken": true
-      },
-      {
-        "url": {
-          "protocol": "https:",
-          "slashes": true,
-          "auth": null,
-          "host": "beta.gouv.fr",
-          "port": null,
-          "hostname": "beta.gouv.fr",
-          "hash": null,
-          "search": null,
-          "query": null,
-          "pathname": "/incubateurs/ALLiaNCE",
-          "path": "/incubateurs/ALLiaNCE",
-          "href": "https://beta.gouv.fr/incubateurs/ALLiaNCE"
-        },
-        "link": "https://beta.gouv.fr/incubateurs/ALLiaNCE",
-        "line": "https://beta.gouv.fr/incubateurs/ALLiaNCE",
-        "broken": true
-      }
-    ],
+    "404": null,
     "url": "https://beta.gouv.fr/startups/seves.html",
     "category": "startup",
     "betaId": "seves",
@@ -25055,13 +24831,13 @@
         "testsPassed": 7,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 22 Nov 2026 06:04:57 GMT",
+          "date": "Sun, 29 Nov 2026 06:29:39 GMT",
           "content-type": "text/html",
           "transfer-encoding": "chunked",
           "connection": "close",
-          "x-request-id": "47c9992f-58f5-4dba-9f8d-97778d459dfc",
-          "last-modified": "Fri, 20 Nov 2026 18:21:34 GMT",
-          "etag": "W/\"6b008fae-dca8\"",
+          "x-request-id": "455c7fce-aad1-43d3-a176-c8123508ac98",
+          "last-modified": "Fri, 27 Nov 2026 18:19:05 GMT",
+          "etag": "W/\"6b09c999-eaf8\"",
           "strict-transport-security": "max-age=31536000"
         }
       },
@@ -27472,7 +27248,7 @@
           "value": "1",
           "domain": "beta.gouv.fr",
           "path": "/",
-          "expires": 1795329315,
+          "expires": 1795935599,
           "size": 15,
           "httpOnly": false,
           "secure": false,
@@ -27484,10 +27260,10 @@
         },
         {
           "name": "_pk_id.1.968e",
-          "value": "a406919d2ed8b27b.1795327515.",
+          "value": "aaf30104085054fa.1795933799.",
           "domain": "beta.gouv.fr",
           "path": "/",
-          "expires": 1829282715,
+          "expires": 1829888999,
           "size": 41,
           "httpOnly": false,
           "secure": false,
@@ -27501,11 +27277,11 @@
       "headers": {
         "content-encoding": "gzip",
         "content-type": "text/html",
-        "date": "Sun, 22 Nov 2026 06:05:13 GMT",
-        "etag": "W/\"6b008fae-dca8\"",
-        "last-modified": "Fri, 20 Nov 2026 18:21:34 GMT",
+        "date": "Sun, 29 Nov 2026 06:29:57 GMT",
+        "etag": "W/\"6b09c999-eaf8\"",
+        "last-modified": "Fri, 27 Nov 2026 18:19:05 GMT",
         "strict-transport-security": "max-age=31536000",
-        "x-request-id": "134d70cd-2419-459a-bb7b-62d8d293fd00"
+        "x-request-id": "772b0cba-7d30-4e7d-8129-eb16630e4d4c"
       },
       "endpoints": [
         {
@@ -27707,8 +27483,8 @@
     "zap": {
       "@programName": "ZAP",
       "@version": "2.17.0",
-      "@generated": "Sun, 22 Nov 2026 06:02:46",
-      "created": "2026-11-22T06:02:46.672114278Z",
+      "@generated": "Sun, 29 Nov 2026 06:27:30",
+      "created": "2026-11-29T06:27:30.780218946Z",
       "insights": [
         {
           "level": "Low",
@@ -27716,7 +27492,7 @@
           "site": "",
           "key": "insight.log.warn",
           "description": "ZAP warnings logged - see the zap.log file for details",
-          "statistic": "63"
+          "statistic": "61"
         },
         {
           "level": "Info",
@@ -27748,7 +27524,7 @@
           "site": "https://beta.gouv.fr",
           "key": "insight.endpoint.ctype.application/json",
           "description": "Percentage of endpoints with content type application/json",
-          "statistic": "1"
+          "statistic": "2"
         },
         {
           "level": "Info",
@@ -27788,7 +27564,7 @@
           "site": "https://beta.gouv.fr",
           "key": "insight.endpoint.ctype.image/x-icon",
           "description": "Percentage of endpoints with content type image/x-icon",
-          "statistic": "1"
+          "statistic": "2"
         },
         {
           "level": "Info",
@@ -27805,14 +27581,6 @@
           "key": "insight.endpoint.ctype.text/html",
           "description": "Percentage of endpoints with content type text/html",
           "statistic": "80"
-        },
-        {
-          "level": "Info",
-          "reason": "Informational",
-          "site": "https://beta.gouv.fr",
-          "key": "insight.endpoint.ctype.text/xml",
-          "description": "Percentage of endpoints with content type text/xml",
-          "statistic": "1"
         },
         {
           "level": "Info",
@@ -27836,7 +27604,7 @@
           "site": "https://beta.gouv.fr",
           "key": "insight.response.slow",
           "description": "Percentage of slow responses",
-          "statistic": "9"
+          "statistic": "100"
         }
       ],
       "site": [
@@ -29935,15 +29703,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://beta.gouv.fr/startups/seves.html",
-        "size": 1701.922,
-        "nodes": 574,
+        "size": 1709.665,
+        "nodes": 611,
         "requests": 32,
         "grade": "C",
-        "score": 60,
-        "ges": 1.8,
-        "water": 2.7,
+        "score": 59,
+        "ges": 1.82,
+        "water": 2.73,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 05:56:29.587899",
+        "date": "2026-11-29 06:22:23.356914",
         "page_type": null
       }
     ],
@@ -29952,7 +29720,6 @@
       "detected": true
     },
     "summary": {
-      "404": 8,
       "httpGrade": "C",
       "nmapGrade": "A",
       "nmapOpenPortsCount": 2,
@@ -30011,12 +29778,12 @@
         "testsPassed": 10,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 22 Nov 2026 06:13:50 GMT",
+          "date": "Sun, 29 Nov 2026 06:33:27 GMT",
           "content-type": "text/html; charset=utf-8",
           "transfer-encoding": "chunked",
           "connection": "close",
-          "x-request-id": "672f417e-87b0-4802-8ee3-c054914c17c7",
-          "content-security-policy": "style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-edvyGnywO6rx8qjyFeXrnQ=='; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; font-src 'self' maxcdn.bootstrapcdn.com; script-src 'self' stats.beta.gouv.fr 'nonce-edvyGnywO6rx8qjyFeXrnQ=='; default-src 'self'; img-src 'self' data:; frame-ancestors 'self'; form-action 'self'; frame-src https://tube.numerique.gouv.fr",
+          "x-request-id": "039d1b53-98fc-4e26-bd0b-d533a4fcfd5e",
+          "content-security-policy": "style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-P+zCmDfWVlasYG/b1trs+w=='; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; font-src 'self' maxcdn.bootstrapcdn.com; frame-ancestors 'self'; script-src 'self' stats.beta.gouv.fr 'nonce-P+zCmDfWVlasYG/b1trs+w=='; form-action 'self'; img-src 'self' data:; default-src 'self'; frame-src https://tube.numerique.gouv.fr",
           "x-frame-options": "DENY",
           "vary": "Cookie",
           "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
@@ -30024,7 +29791,7 @@
           "referrer-policy": "same-origin",
           "cross-origin-opener-policy": "same-origin",
           "set-cookie": [
-            "csrftoken=YzRmpBOF9lTyxGBzt1hHzjUmqtgaoz6O; expires=Sun, 21 Nov 2027 06:13:50 GMT; Max-Age=31449600; Path=/; SameSite=Lax; Secure"
+            "csrftoken=qppIbL1JiTgx0F12C3jB1T6H3wK5boeW; expires=Sun, 28 Nov 2027 06:33:27 GMT; Max-Age=31449600; Path=/; SameSite=Lax; Secure"
           ]
         }
       },
@@ -30036,7 +29803,7 @@
           "scoreModifier": 5,
           "data": {
             "style-src": [
-              "'nonce-edvygnywo6rx8qjyfexrnq=='",
+              "'nonce-p+zcmdfwvlasyg/b1trs+w=='",
               "'self'",
               "maxcdn.bootstrapcdn.com",
               "stats.beta.gouv.fr"
@@ -30050,22 +29817,22 @@
               "'self'",
               "maxcdn.bootstrapcdn.com"
             ],
+            "frame-ancestors": [
+              "'self'"
+            ],
             "script-src": [
-              "'nonce-edvygnywo6rx8qjyfexrnq=='",
+              "'nonce-p+zcmdfwvlasyg/b1trs+w=='",
               "'self'",
               "stats.beta.gouv.fr"
             ],
-            "default-src": [
+            "form-action": [
               "'self'"
             ],
             "img-src": [
               "'self'",
               "data:"
             ],
-            "frame-ancestors": [
-              "'self'"
-            ],
-            "form-action": [
+            "default-src": [
               "'self'"
             ],
             "frame-src": [
@@ -30097,7 +29864,7 @@
           "data": {
             "csrftoken": {
               "domain": "aides-agri.beta.gouv.fr",
-              "expires": "2027-11-21T06:13:50.000Z",
+              "expires": "2027-11-28T06:33:27.000Z",
               "max-age": 31449600,
               "path": "/",
               "port": null,
@@ -30187,7 +29954,7 @@
       "uptime": 100,
       "down": false,
       "down_since": null,
-      "up_since": "2026-11-21T11:03:20Z",
+      "up_since": "2026-11-25T11:56:35Z",
       "error": null,
       "period": 300,
       "string_match": "",
@@ -30197,8 +29964,8 @@
         "email:1508416928",
         "email:3377248036"
       ],
-      "last_check_at": "2026-11-22T06:17:28Z",
-      "next_check_at": "2026-11-22T06:22:26Z",
+      "last_check_at": "2026-11-29T06:34:18Z",
+      "next_check_at": "2026-11-29T06:39:17Z",
       "created_at": "2025-05-20T14:37:43Z",
       "mute_until": null,
       "last_status": 200,
@@ -30217,7 +29984,7 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-11-22T06:07:32Z",
+        "tested_at": "2026-11-29T06:19:25Z",
         "expires_at": "2027-02-08T13:09:40Z",
         "valid": true,
         "error": null,
@@ -30233,20 +30000,20 @@
         }
       },
       "domain": {
-        "tested_at": "2026-11-21T09:34:30Z",
+        "tested_at": "2026-11-28T13:35:28Z",
         "expires_at": "2098-12-31T23:00:00Z",
-        "remaining_days": 26337,
+        "remaining_days": 26330,
         "source": "RDAP"
       },
       "metrics": {
         "apdex": 1,
         "timings": {
           "redirect": 0,
-          "namelookup": 25,
+          "namelookup": 23,
           "connection": 25,
-          "handshake": 28,
-          "response": 89,
-          "total": 167
+          "handshake": 29,
+          "response": 84,
+          "total": 162
         }
       },
       "uptimeGrade": "A",
@@ -30277,53 +30044,16 @@
       "grade": "A"
     },
     "dependabot": {
-      "totalCount": 1,
-      "grade": "C",
+      "totalCount": 0,
+      "grade": "A",
       "repositories": [
         {
           "url": "https://github.com/betagouv/aides-agri",
           "vulnerabilityAlerts": {
-            "totalCount": 1,
-            "nodes": [
-              {
-                "dismissedAt": null,
-                "createdAt": "2026-11-13T06:39:33Z",
-                "securityVulnerability": {
-                  "severity": "MODERATE",
-                  "package": {
-                    "name": "basic-ftp"
-                  },
-                  "advisory": {
-                    "identifiers": [
-                      {
-                        "type": "GHSA",
-                        "value": "GHSA-5pm8-86m8-9m6r"
-                      },
-                      {
-                        "type": "CVE",
-                        "value": "CVE-2026-126345"
-                      }
-                    ],
-                    "references": [
-                      {
-                        "url": "https://github.com/patrickjuchli/basic-ftp/security/advisories/GHSA-5pm8-86m8-9m6r"
-                      },
-                      {
-                        "url": "https://github.com/patrickjuchli/basic-ftp/commit/a22664a45d889f7d281e5bdd212c68c0a58d0ae6"
-                      },
-                      {
-                        "url": "https://github.com/patrickjuchli/basic-ftp/releases/tag/v6.2.4"
-                      },
-                      {
-                        "url": "https://github.com/advisories/GHSA-5pm8-86m8-9m6r"
-                      }
-                    ]
-                  }
-                }
-              }
-            ]
+            "totalCount": 0,
+            "nodes": []
           },
-          "grade": "C"
+          "grade": "A"
         }
       ]
     },
@@ -35025,7 +34755,7 @@
           "value": "1",
           "domain": "aides-agri.beta.gouv.fr",
           "path": "/",
-          "expires": 1795329847,
+          "expires": 1795935821,
           "size": 17,
           "httpOnly": false,
           "secure": false,
@@ -35037,10 +34767,10 @@
         },
         {
           "name": "csrftoken",
-          "value": "PzFYSV41z32mepflXlAEnAbQyeg4CPl0",
+          "value": "I0PM8vH4ekBi4genwb0F2rmBBAN2xcqt",
           "domain": "aides-agri.beta.gouv.fr",
           "path": "/",
-          "expires": 1826777645.848543,
+          "expires": 1827383620.431407,
           "size": 41,
           "httpOnly": false,
           "secure": true,
@@ -35052,10 +34782,10 @@
         },
         {
           "name": "_pk_id.186.a3bd",
-          "value": "b1b4270de92a227e.1795328047.",
+          "value": "b91230b2dac629bd.1795934022.",
           "domain": "aides-agri.beta.gouv.fr",
           "path": "/",
-          "expires": 1829283247,
+          "expires": 1829889222,
           "size": 43,
           "httpOnly": false,
           "secure": false,
@@ -35068,22 +34798,22 @@
       ],
       "headers": {
         "content-encoding": "gzip",
-        "content-security-policy": "img-src 'self' data:; font-src 'self' maxcdn.bootstrapcdn.com; form-action 'self'; frame-ancestors 'self'; frame-src https://tube.numerique.gouv.fr; default-src 'self'; style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-znaz6VmFUpj08iihp0HIPA=='; script-src 'self' stats.beta.gouv.fr 'nonce-znaz6VmFUpj08iihp0HIPA=='; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net",
+        "content-security-policy": "style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-GBcTCLTOuJj1w4N24LtJXA=='; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; font-src 'self' maxcdn.bootstrapcdn.com; frame-ancestors 'self'; script-src 'self' stats.beta.gouv.fr 'nonce-GBcTCLTOuJj1w4N24LtJXA=='; form-action 'self'; img-src 'self' data:; default-src 'self'; frame-src https://tube.numerique.gouv.fr",
         "content-type": "text/html; charset=utf-8",
         "cross-origin-opener-policy": "same-origin",
-        "date": "Sun, 22 Nov 2026 06:14:05 GMT",
+        "date": "Sun, 29 Nov 2026 06:33:40 GMT",
         "referrer-policy": "same-origin",
-        "set-cookie": "csrftoken=PzFYSV41z32mepflXlAEnAbQyeg4CPl0; expires=Sun, 21 Nov 2027 06:14:05 GMT; Max-Age=31449600; Path=/; SameSite=Lax; Secure",
+        "set-cookie": "csrftoken=I0PM8vH4ekBi4genwb0F2rmBBAN2xcqt; expires=Sun, 28 Nov 2027 06:33:40 GMT; Max-Age=31449600; Path=/; SameSite=Lax; Secure",
         "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
         "vary": "Cookie",
         "x-content-type-options": "nosniff",
         "x-frame-options": "DENY",
-        "x-request-id": "70487d5c-5cdf-49b2-9b11-3555a5ad6a3a"
+        "x-request-id": "4affbc43-54a9-482d-be8f-5f819a76eefd"
       },
       "endpoints": [
         {
           "hostname": "aides-agri.beta.gouv.fr",
-          "ip": "109.232.236.90",
+          "ip": "109.232.233.130",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -35282,8 +35012,8 @@
     "zap": {
       "@programName": "ZAP",
       "@version": "2.17.0",
-      "@generated": "Sun, 22 Nov 2026 06:11:45",
-      "created": "2026-11-22T06:11:45.937290285Z",
+      "@generated": "Sun, 29 Nov 2026 06:31:25",
+      "created": "2026-11-29T06:31:25.220882886Z",
       "insights": [
         {
           "level": "Low",
@@ -35291,7 +35021,7 @@
           "site": "",
           "key": "insight.log.warn",
           "description": "ZAP warnings logged - see the zap.log file for details",
-          "statistic": "3"
+          "statistic": "2"
         },
         {
           "level": "Low",
@@ -35411,7 +35141,7 @@
           "site": "https://aides-agri.beta.gouv.fr",
           "key": "insight.endpoint.total",
           "description": "Count of total endpoints",
-          "statistic": "808"
+          "statistic": "848"
         }
       ],
       "site": [
@@ -35839,7 +35569,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://aides-agri.beta.gouv.fr",
-        "size": 1580.259,
+        "size": 1579.762,
         "nodes": 473,
         "requests": 43,
         "grade": "C",
@@ -35847,7 +35577,7 @@
         "ges": 1.74,
         "water": 2.61,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 06:08:33.003521",
+        "date": "2026-11-29 06:28:41.227811",
         "page_type": null
       }
     ],
@@ -35865,8 +35595,8 @@
       "nmapGrade": "A",
       "nmapOpenPortsCount": 2,
       "nmapOpenPortsGrade": "A",
-      "dependabotGrade": "C",
-      "dependabotCount": 1,
+      "dependabotGrade": "A",
+      "dependabotCount": 0,
       "codescanCount": 0,
       "codescanGrade": "A",
       "testsslExpireSoon": false,
@@ -35921,11 +35651,11 @@
         "testsPassed": 9,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 22 Nov 2026 06:18:42 GMT",
+          "date": "Sun, 29 Nov 2026 06:34:54 GMT",
           "content-type": "text/html; charset=utf-8",
           "transfer-encoding": "chunked",
           "connection": "close",
-          "x-request-id": "1fff650d-dbeb-4064-b5d3-569389a561b9",
+          "x-request-id": "184043ca-3122-487d-9434-53de1dea0d65",
           "x-frame-options": "SAMEORIGIN",
           "content-security-policy": "frame-ancestors 'self'",
           "vary": "Sec-Fetch-Dest, Accept-Language, Cookie",
@@ -40759,11 +40489,11 @@
         },
         {
           "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/985sqoiudwdfnuemt74raqc27"
+          "url": "https://media.licdn.com/embeds/native-document.html"
         },
         {
           "type": "unknown",
-          "url": "https://media.licdn.com/dms/image/v2/D4E22AQGLHV75AOUZuQ/feedshare-image-high-res/B4EaCpfDKqHoAU-/0/1789549884335?e=2147483647&v=beta&t=kIgCsp467aJ9dhV37PWpf2YSSzpLez2kiIOFPu3bSIo"
+          "url": "https://static.licdn.com/aero-v1/sc/h/985sqoiudwdfnuemt74raqc27"
         },
         {
           "type": "unknown",
@@ -40775,7 +40505,7 @@
         },
         {
           "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/22ifp2etz8kb9tgjqn65s9ics"
+          "url": "https://static.licdn.com/aero-v1/sc/h/2tzoeodxy0zug4455msr0oq0v"
         },
         {
           "type": "unknown",
@@ -40831,11 +40561,99 @@
         },
         {
           "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/a0e8rff6djeoq8iympcysuqfu"
+        },
+        {
+          "type": "unknown",
           "url": "https://static.licdn.com/aero-v1/sc/h/8fkga714vy9b2wk5auqo5reeb"
         },
         {
           "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/70k0g8kmgdfjjymflqqzipzxj"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/4ol9mo4lxvobj5ww3va90wz1o"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/l7s88viq07vqke49pnrbl5e4"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/gs508lg3t2o81tq7pmcgn6m2"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/64x33s3lxd27lb5jrntc2qt3s"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/a6mgx8l1bgv7yyvnzsn6mnxhn"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/e97efymj9gvxv32086hxtsg5r"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/985sqoiudwdfnuemt74raqc27"
+        },
+        {
+          "type": "unknown",
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQGLHV75AOUZuQ/feedshare-image-high-res/B4EaCpfDKqHoAU-/0/1789549884335?e=2147483647&v=beta&t=kIgCsp467aJ9dhV37PWpf2YSSzpLez2kiIOFPu3bSIo"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/22ifp2etz8kb9tgjqn65s9ics"
+        },
+        {
+          "type": "unknown",
+          "url": "https://media.licdn.com/dms/image/v2/D4E0BAQGvzQNZU80DxA/company-logo_100_100/B4EZkOc1WEIUAQ-/0/1756884063976/agreste_agriculture_logo?e=2147483647&v=beta&t=KkAveoqlIEy6Yh94XTP32KSkItix9ALZmzEJOE5joAY"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/8fkga714vy9b2wk5auqo5reeb"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/bn39hirwzjqj18ej1fkz55671"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/70k0g8kmgdfjjymflqqzipzxj"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/4ol9mo4lxvobj5ww3va90wz1o"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/l7s88viq07vqke49pnrbl5e4"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/gs508lg3t2o81tq7pmcgn6m2"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/64x33s3lxd27lb5jrntc2qt3s"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/a6mgx8l1bgv7yyvnzsn6mnxhn"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/e97efymj9gvxv32086hxtsg5r"
+        },
+        {
+          "type": "unknown",
           "url": "https://static.licdn.com/aero-v1/sc/h/a0e8rff6djeoq8iympcysuqfu"
+        },
+        {
+          "type": "unknown",
+          "url": "https://static.licdn.com/aero-v1/sc/h/2tzoeodxy0zug4455msr0oq0v"
         },
         {
           "type": "unknown",
@@ -40847,111 +40665,7 @@
         },
         {
           "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/2tzoeodxy0zug4455msr0oq0v"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/70k0g8kmgdfjjymflqqzipzxj"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/4ol9mo4lxvobj5ww3va90wz1o"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/l7s88viq07vqke49pnrbl5e4"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/gs508lg3t2o81tq7pmcgn6m2"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/64x33s3lxd27lb5jrntc2qt3s"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/a6mgx8l1bgv7yyvnzsn6mnxhn"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/e97efymj9gvxv32086hxtsg5r"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/8fkga714vy9b2wk5auqo5reeb"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/70k0g8kmgdfjjymflqqzipzxj"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/4ol9mo4lxvobj5ww3va90wz1o"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/l7s88viq07vqke49pnrbl5e4"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/gs508lg3t2o81tq7pmcgn6m2"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/64x33s3lxd27lb5jrntc2qt3s"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/a6mgx8l1bgv7yyvnzsn6mnxhn"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/e97efymj9gvxv32086hxtsg5r"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/bn39hirwzjqj18ej1fkz55671"
-        },
-        {
-          "type": "unknown",
-          "url": "https://media.licdn.com/embeds/native-document.html"
-        },
-        {
-          "type": "unknown",
           "url": "https://media.licdn.com/dms/image/v2/D4E0BAQGvzQNZU80DxA/company-logo_100_100/B4EZkOc1WEIUAQ-/0/1756884063976/agreste_agriculture_logo?e=2147483647&v=beta&t=KkAveoqlIEy6Yh94XTP32KSkItix9ALZmzEJOE5joAY"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/a0e8rff6djeoq8iympcysuqfu"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/2tzoeodxy0zug4455msr0oq0v"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/985sqoiudwdfnuemt74raqc27"
-        },
-        {
-          "type": "unknown",
-          "url": "https://media.licdn.com/dms/image/v2/D4E0BAQGvzQNZU80DxA/company-logo_100_100/B4EZkOc1WEIUAQ-/0/1756884063976/agreste_agriculture_logo?e=2147483647&v=beta&t=KkAveoqlIEy6Yh94XTP32KSkItix9ALZmzEJOE5joAY"
-        },
-        {
-          "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/bn39hirwzjqj18ej1fkz55671"
-        },
-        {
-          "type": "google",
-          "url": "https://www.google.com/recaptcha/enterprise.js?render=6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "unknown",
-          "url": "https://li.protechts.net/index.html?ts=1795328340549&r_id=AAZg13P0FOfY2G6XeweZqg%3D%3D&app_id=PXdOjV695v&uc=scraping&d_id=61c15e93dbb08bfc054195d50f591b4b49c1806c8756922dbc516e3472a344a0"
         },
         {
           "type": "unknown",
@@ -40971,23 +40685,11 @@
         },
         {
           "type": "unknown",
-          "url": "https://static.licdn.com/aero-v1/sc/h/2tzoeodxy0zug4455msr0oq0v"
-        },
-        {
-          "type": "unknown",
-          "url": "https://www.linkedin.com/li/track"
-        },
-        {
-          "type": "unknown",
-          "url": "https://li.protechts.net/index.html?ts=1795328340633&r_id=AAZg13P0QWOrOkbYHZsnjA%3D%3D&app_id=PXdOjV695v&uc=scraping&d_id=61c15e93dbb08bfc054195d50f591b4b49c1806c8756922dbc516e3472a344a0"
+          "url": "https://li.protechts.net/index.html?ts=1795934111042&r_id=AAZhZH6xBme%2FWY1just4rg%3D%3D&app_id=PXdOjV695v&uc=scraping&d_id=0f5112d9697388bd42ff821daa5963c94b8d6e80f50119aadd9cb7e6a139cb0d"
         },
         {
           "type": "unknown",
           "url": "https://static.licdn.com/sc/h/e431d60yf5o1md38e1f9vhuzy"
-        },
-        {
-          "type": "unknown",
-          "url": "https://media.licdn.com/dms/image/v2/D4E0BAQGvzQNZU80DxA/company-logo_100_100/B4EZkOc1WEIUAQ-/0/1756884063976/agreste_agriculture_logo?e=2147483647&v=beta&t=KkAveoqlIEy6Yh94XTP32KSkItix9ALZmzEJOE5joAY"
         },
         {
           "type": "unknown",
@@ -41007,6 +40709,10 @@
         },
         {
           "type": "unknown",
+          "url": "https://media.licdn.com/embeds/native-document.html"
+        },
+        {
+          "type": "unknown",
           "url": "https://static.licdn.com/sc/h/320ma1ud9mwhs2968luocp81r"
         },
         {
@@ -41015,23 +40721,15 @@
         },
         {
           "type": "unknown",
-          "url": "https://client.protechts.net/PXdOjV695v/main.min.js"
+          "url": "https://www.linkedin.com/li/track"
         },
         {
           "type": "unknown",
-          "url": "https://media.licdn.com/dms/image/v2/D4E22AQH7yhlhSFXhMg/feedshare-shrink_800/B4EaDxMvZzKAAc-/0/1790753044475?e=2147483647&v=beta&t=Cfbx6g8StIYHdWDZ8JLeVRcZqSo3RtyWhEZpmKl9XhE"
-        },
-        {
-          "type": "unknown",
-          "url": "https://client.protechts.net/PXdOjV695v/main.min.js"
+          "url": "https://static.licdn.com/aero-v1/sc/h/22ifp2etz8kb9tgjqn65s9ics"
         },
         {
           "type": "unknown",
           "url": "https://media.licdn.com/dms/image/v2/D4E22AQGLHV75AOUZuQ/feedshare-image-high-res/B4EaCpfDKqHoAU-/0/1789549884335?e=2147483647&v=beta&t=kIgCsp467aJ9dhV37PWpf2YSSzpLez2kiIOFPu3bSIo"
-        },
-        {
-          "type": "unknown",
-          "url": "https://media.licdn.com/embeds/native-document.html"
         },
         {
           "type": "google",
@@ -41043,31 +40741,19 @@
         },
         {
           "type": "unknown",
-          "url": "https://li.protechts.net/index.html?ts=1795328340770&r_id=AAZg13P0ks7k6f558d0fww%3D%3D&app_id=PXdOjV695v&uc=scraping&d_id=61c15e93dbb08bfc054195d50f591b4b49c1806c8756922dbc516e3472a344a0"
+          "url": "https://li.protechts.net/index.html?ts=1795934111117&r_id=AAZhZH6xQ9DgzuWdp%2B3VZQ%3D%3D&app_id=PXdOjV695v&uc=scraping&d_id=0f5112d9697388bd42ff821daa5963c94b8d6e80f50119aadd9cb7e6a139cb0d"
         },
         {
           "type": "unknown",
-          "url": "https://www.linkedin.com/apfc/collect"
+          "url": "https://media.licdn.com/dms/image/v2/D4E0BAQGvzQNZU80DxA/company-logo_100_100/B4EZkOc1WEIUAQ-/0/1756884063976/agreste_agriculture_logo?e=2147483647&v=beta&t=KkAveoqlIEy6Yh94XTP32KSkItix9ALZmzEJOE5joAY"
         },
         {
           "type": "unknown",
-          "url": "https://media.licdn.com/embeds/public/artdeco%2Fstatic%2Fimages%2Ficons.svg?version=2.0.680"
-        },
-        {
-          "type": "unknown",
-          "url": "https://tzm.protechts.net/ns?c=9ba034b0-e63c-11f1-9fc2-0959735305d5"
+          "url": "https://media.licdn.com/dms/image/v2/D4E22AQH7yhlhSFXhMg/feedshare-shrink_800/B4EaDxMvZzKAAc-/0/1790753044475?e=2147483647&v=beta&t=Cfbx6g8StIYHdWDZ8JLeVRcZqSo3RtyWhEZpmKl9XhE"
         },
         {
           "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
+          "url": "https://www.google.com/recaptcha/enterprise.js?render=6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -41075,7 +40761,7 @@
         },
         {
           "type": "unknown",
-          "url": "https://collector-pxdojv695v.protechts.net/api/v2/msft"
+          "url": "https://li.protechts.net/index.html?ts=1795934111137&r_id=AAZhZH6xVrX%2BF174t3p2PA%3D%3D&app_id=PXdOjV695v&uc=scraping&d_id=0f5112d9697388bd42ff821daa5963c94b8d6e80f50119aadd9cb7e6a139cb0d"
         },
         {
           "type": "unknown",
@@ -41083,11 +40769,43 @@
         },
         {
           "type": "unknown",
+          "url": "https://media.licdn.com/embeds/public/artdeco%2Fstatic%2Fimages%2Ficons.svg?version=2.0.681"
+        },
+        {
+          "type": "unknown",
           "url": "https://www.linkedin.com/li/track"
         },
         {
+          "type": "unknown",
+          "url": "https://www.linkedin.com/li/track"
+        },
+        {
+          "type": "unknown",
+          "url": "https://client.protechts.net/PXdOjV695v/main.min.js"
+        },
+        {
+          "type": "unknown",
+          "url": "https://client.protechts.net/PXdOjV695v/main.min.js"
+        },
+        {
           "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -41095,39 +40813,15 @@
         },
         {
           "type": "unknown",
-          "url": "https://tzm.protechts.net/ns?c=9bad7b20-e63c-11f1-936f-1d238cf1358c"
+          "url": "https://tzm.protechts.net/ns?c=06fe0e30-ebbf-11f1-bcb8-292952188789"
         },
         {
           "type": "unknown",
           "url": "https://collector-pxdojv695v.protechts.net/api/v2/msft"
-        },
-        {
-          "type": "unknown",
-          "url": "https://tzm.protechts.net/ns?c=9bb98910-e63c-11f1-8ab7-d16a4589e451"
-        },
-        {
-          "type": "unknown",
-          "url": "https://collector-pxdojv695v.protechts.net/api/v2/msft"
-        },
-        {
-          "type": "unknown",
-          "url": "https://ri.px-cloud.net/index.js?v=9bb7b35f-e63c-11f1-8c37-bc4841dc6078&a=PXdOjV695v"
-        },
-        {
-          "type": "unknown",
-          "url": "https://www.linkedin.com/li/track"
-        },
-        {
-          "type": "unknown",
-          "url": "https://www.linkedin.com/li/track"
         },
         {
           "type": "unknown",
           "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-master-manifest/B4EaDO2uNiKEBY-/0/1790176848763?e=2147483647&v=beta&t=-3fC7DyOK3IBjfad-Q7J8mZ8iW2BIv3IIC44HEY5a-U"
-        },
-        {
-          "type": "unknown",
-          "url": "https://www.linkedin.com/li/track"
         },
         {
           "type": "unknown",
@@ -41139,83 +40833,47 @@
         },
         {
           "type": "unknown",
-          "url": "https://ri.px-cloud.net/index.js?v=9bbd9ac9-e63c-11f1-88be-cb9e99b7ee64&a=PXdOjV695v"
+          "url": "https://tzm.protechts.net/ns?c=070699b0-ebbf-11f1-bb6a-818033124e9d"
         },
         {
           "type": "unknown",
-          "url": "https://ri.px-cloud.net/index.js?v=9bc7cbee-e63c-11f1-a42d-b8e3e3f1b5c8&a=PXdOjV695v"
-        },
-        {
-          "type": "google",
-          "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC&co=aHR0cHM6Ly93d3cubGlua2VkaW4uY29tOjQ0Mw..&hl=en&v=4i3aN5wAweL7i3ADI7BSX4B-&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=qj9p9fpwriol",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
+          "url": "https://collector-pxdojv695v.protechts.net/api/v2/msft"
         },
         {
           "type": "unknown",
-          "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_800/B4EaDO2uNiKEAk-/0/1790176848763?e=1796256000&v=beta&t=IQzZQkzyMEvPmVhw1S2QxdSlIlVf-OW0cSk3QJllBaY"
+          "url": "https://tzm.protechts.net/ns?c=070ab860-ebbf-11f1-b771-1d3c4bc475e5"
         },
         {
           "type": "unknown",
-          "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_160/B4EaDO2uNiKEAc-/0/1790176848763?e=1796256000&v=beta&t=sGzFzwl3G34daTU2Zwp-lpSPyAWqHjZfUMMUHNNxcSg"
+          "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_800/B4EaDO2uNiKEAk-/0/1790176848763?e=1796860800&v=beta&t=LX9HHwyeoKrcVqa4O0jx_9hl6h4n4FxRwL6GgTRcL7k"
         },
         {
           "type": "unknown",
-          "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_1280/B4EaDO2uNiKEAQ-/0/1790176848763?e=1796256000&v=beta&t=fprIWoo_-eRGCDVNmK8dtW0O2VgwIqKAKLz_PmG8fo0"
+          "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_160/B4EaDO2uNiKEAc-/0/1790176848763?e=1796860800&v=beta&t=YYS0K21fOa30QACFUV_n5tdTmcIqSLCrJBHhl0qM6gU"
         },
         {
           "type": "unknown",
-          "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_1920/B4EaDO2uNiKEAo-/0/1790176848763?e=1796256000&v=beta&t=mMS8uA4joXtDCTgryRRn502-Zl5V0lDFvpwUFpece04"
+          "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_1280/B4EaDO2uNiKEAQ-/0/1790176848763?e=1796860800&v=beta&t=O4SCdLDg6OaxR80AjmWlHM8ghepKnwSkYjQiwXsB62w"
         },
         {
           "type": "unknown",
-          "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_480/B4EaDO2uNiKEAg-/0/1790176848763?e=1796256000&v=beta&t=KB9d9UlfNdJFZ-J7TW78MDRrPyFWSDieMjm-IRHSRdg"
+          "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_1920/B4EaDO2uNiKEAo-/0/1790176848763?e=1796860800&v=beta&t=pd4VTq7gIsNshDBoAC2KS2mHO2VsH7bI0Lv5zKsRc1s"
+        },
+        {
+          "type": "unknown",
+          "url": "https://media.licdn.com/dms/document/pl/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_480/B4EaDO2uNiKEAg-/0/1790176848763?e=1796860800&v=beta&t=FfGOpJEqI0BuwTSTWWoWOetAwaNJsne4wDUTCRvzRJI"
+        },
+        {
+          "type": "unknown",
+          "url": "https://collector-pxdojv695v.protechts.net/api/v2/msft"
+        },
+        {
+          "type": "unknown",
+          "url": "https://media.licdn.com/dms/image/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_480/B4EaDO2uNiKEAg-/1/1790176848064?e=1796860800&v=beta&t=WYscpnTpxXBaeMddVJxJ7sbj82k0A3tRdySpf_Oshg4"
         },
         {
           "type": "google",
-          "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC&co=aHR0cHM6Ly93d3cubGlua2VkaW4uY29tOjQ0Mw..&hl=en&v=4i3aN5wAweL7i3ADI7BSX4B-&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=d1lqphi31o95",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google",
-          "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC&co=aHR0cHM6Ly93d3cubGlua2VkaW4uY29tOjQ0Mw..&hl=en&v=4i3aN5wAweL7i3ADI7BSX4B-&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=kvbba3t0i41o",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/styles__ltr.css",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/styles__ltr.css",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
+          "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC&co=aHR0cHM6Ly93d3cubGlua2VkaW4uY29tOjQ0Mw..&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=atphpzeetq8d",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -41223,11 +40881,11 @@
         },
         {
           "type": "unknown",
-          "url": "https://media.licdn.com/dms/image/v2/D4E1FAQE7GCms-L1eeA/feedshare-document-images_480/B4EaDO2uNiKEAg-/1/1790176848064?e=1796256000&v=beta&t=iRPhQwopimQGe2wADz0qgAFPL8pWsxVQ6lhTuLOdVUA"
+          "url": "https://www.linkedin.com/li/track"
         },
         {
           "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/styles__ltr.css",
+          "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC&co=aHR0cHM6Ly93d3cubGlua2VkaW4uY29tOjQ0Mw..&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=9xjgg3ocrth8",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -41235,7 +40893,7 @@
         },
         {
           "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/styles__ltr.css",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -41243,7 +40901,7 @@
         },
         {
           "type": "google",
-          "url": "https://www.google.com/recaptcha/enterprise/webworker.js?hl=en&v=4i3aN5wAweL7i3ADI7BSX4B-",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -41251,7 +40909,43 @@
         },
         {
           "type": "google",
-          "url": "https://www.google.com/recaptcha/enterprise/webworker.js?hl=en&v=4i3aN5wAweL7i3ADI7BSX4B-",
+          "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC&co=aHR0cHM6Ly93d3cubGlua2VkaW4uY29tOjQ0Mw..&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=11uh7firlqvf",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "unknown",
+          "url": "https://www.linkedin.com/li/track"
+        },
+        {
+          "type": "unknown",
+          "url": "https://www.linkedin.com/li/track"
+        },
+        {
+          "type": "unknown",
+          "url": "https://client.protechts.net/PXdOjV695v/main.min.js"
+        },
+        {
+          "type": "unknown",
+          "url": "https://ri.px-cloud.net/index.js?v=07164fe5-ebbf-11f1-bcc5-5feb70ca69af&a=PXdOjV695v"
+        },
+        {
+          "type": "google",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/styles__ltr.css",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "unknown",
+          "url": "https://ri.px-cloud.net/index.js?v=07165ec5-ebbf-11f1-9684-494a90170db8&a=PXdOjV695v"
+        },
+        {
+          "type": "google",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -41259,7 +40953,67 @@
         },
         {
           "type": "google",
-          "url": "https://www.google.com/recaptcha/enterprise/webworker.js?hl=en&v=4i3aN5wAweL7i3ADI7BSX4B-",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/styles__ltr.css",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "unknown",
+          "url": "https://ri.px-cloud.net/index.js?v=0716451c-ebbf-11f1-bc20-56841a1b3d77&a=PXdOjV695v"
+        },
+        {
+          "type": "google",
+          "url": "https://www.google.com/recaptcha/enterprise/webworker.js?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google",
+          "url": "https://www.google.com/recaptcha/enterprise/webworker.js?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google",
+          "url": "https://www.google.com/recaptcha/enterprise/webworker.js?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+          "details": {
+            "id": "google",
+            "message": "Use hosted Matomo instance"
+          }
+        },
+        {
+          "type": "google",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -41270,32 +41024,8 @@
           "url": "https://collector-pxdojv695v.protechts.net/api/v2/msft"
         },
         {
-          "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
-          "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
-        },
-        {
           "type": "unknown",
           "url": "https://collector-pxdojv695v.protechts.net/api/v2/msft"
-        },
-        {
-          "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
-          "details": {
-            "id": "google",
-            "message": "Use hosted Matomo instance"
-          }
         },
         {
           "type": "unknown",
@@ -41315,6 +41045,10 @@
         },
         {
           "type": "unknown",
+          "url": "https://www.linkedin.com/li/track"
+        },
+        {
+          "type": "unknown",
           "url": "https://collector-pxdojv695v.protechts.net/api/v2/msft"
         },
         {
@@ -41328,10 +41062,6 @@
         {
           "type": "unknown",
           "url": "https://www.linkedin.com/li/track"
-        },
-        {
-          "type": "unknown",
-          "url": "https://www.linkedin.com/apfc/collect"
         },
         {
           "type": "unknown",
@@ -41373,18 +41103,18 @@
         "content-security-policy": "frame-ancestors 'self'",
         "content-type": "text/html; charset=utf-8",
         "cross-origin-opener-policy": "same-origin",
-        "date": "Sun, 22 Nov 2026 06:18:59 GMT",
+        "date": "Sun, 29 Nov 2026 06:35:09 GMT",
         "referrer-policy": "strict-origin-when-cross-origin",
         "strict-transport-security": "max-age=31536000",
         "vary": "Sec-Fetch-Dest, Accept-Language, Cookie",
         "x-content-type-options": "nosniff",
         "x-frame-options": "SAMEORIGIN",
-        "x-request-id": "1a271d7a-ceb6-4fde-b551-41bbc836af21"
+        "x-request-id": "7c7a8994-c5cb-45ad-8055-aca726d318e5"
       },
       "endpoints": [
         {
           "hostname": "agreste.beta.gouv.fr",
-          "ip": "5.104.101.30",
+          "ip": "109.232.236.90",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -41460,7 +41190,7 @@
         },
         {
           "hostname": "static.licdn.com",
-          "ip": "104.18.33.206",
+          "ip": "172.64.154.50",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -41480,7 +41210,7 @@
         },
         {
           "hostname": "media.licdn.com",
-          "ip": "104.18.33.206",
+          "ip": "172.64.154.50",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -41500,7 +41230,7 @@
         },
         {
           "hostname": "www.google.com",
-          "ip": "142.251.154.119",
+          "ip": "142.251.152.119",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -41554,19 +41284,19 @@
         },
         {
           "hostname": "li.protechts.net",
-          "ip": "140.248.150.133",
+          "ip": "151.101.22.133",
           "geoip": {
             "city": {
-              "geoname_id": 4744870,
+              "geoname_id": 5809844,
               "names": {
-                "de": "Ashburn",
-                "en": "Ashburn",
-                "es": "Ashburn",
-                "fr": "Ashburn",
-                "ja": "アッシュバーン",
-                "pt-BR": "Ashburn",
-                "ru": "Ашберн",
-                "zh-CN": "阿什本"
+                "de": "Seattle",
+                "en": "Seattle",
+                "es": "Seattle",
+                "fr": "Seattle",
+                "ja": "シアトル",
+                "pt-BR": "Seattle",
+                "ru": "Сиэтл",
+                "zh-CN": "西雅图"
               }
             },
             "continent": {
@@ -41599,13 +41329,13 @@
             },
             "location": {
               "accuracy_radius": 20,
-              "latitude": 39.0469,
-              "longitude": -77.4903,
-              "metro_code": 511,
-              "time_zone": "America/New_York"
+              "latitude": 47.6109,
+              "longitude": -122.3303,
+              "metro_code": 819,
+              "time_zone": "America/Los_Angeles"
             },
             "postal": {
-              "code": "20149"
+              "code": "98160"
             },
             "registered_country": {
               "geoname_id": 6252001,
@@ -41623,17 +41353,17 @@
             },
             "subdivisions": [
               {
-                "geoname_id": 6254928,
-                "iso_code": "VA",
+                "geoname_id": 5815135,
+                "iso_code": "WA",
                 "names": {
-                  "de": "Virginia",
-                  "en": "Virginia",
-                  "es": "Virginia",
-                  "fr": "Virginie",
-                  "ja": "バージニア州",
-                  "pt-BR": "Virgínia",
-                  "ru": "Вирджиния",
-                  "zh-CN": "弗吉尼亚州"
+                  "de": "Washington",
+                  "en": "Washington",
+                  "es": "Washington",
+                  "fr": "Washington",
+                  "ja": "ワシントン州",
+                  "pt-BR": "Washington",
+                  "ru": "Вашингтон",
+                  "zh-CN": "华盛顿州"
                 }
               }
             ]
@@ -41641,19 +41371,19 @@
         },
         {
           "hostname": "client.protechts.net",
-          "ip": "140.248.150.133",
+          "ip": "151.101.22.133",
           "geoip": {
             "city": {
-              "geoname_id": 4744870,
+              "geoname_id": 5809844,
               "names": {
-                "de": "Ashburn",
-                "en": "Ashburn",
-                "es": "Ashburn",
-                "fr": "Ashburn",
-                "ja": "アッシュバーン",
-                "pt-BR": "Ashburn",
-                "ru": "Ашберн",
-                "zh-CN": "阿什本"
+                "de": "Seattle",
+                "en": "Seattle",
+                "es": "Seattle",
+                "fr": "Seattle",
+                "ja": "シアトル",
+                "pt-BR": "Seattle",
+                "ru": "Сиэтл",
+                "zh-CN": "西雅图"
               }
             },
             "continent": {
@@ -41686,13 +41416,13 @@
             },
             "location": {
               "accuracy_radius": 20,
-              "latitude": 39.0469,
-              "longitude": -77.4903,
-              "metro_code": 511,
-              "time_zone": "America/New_York"
+              "latitude": 47.6109,
+              "longitude": -122.3303,
+              "metro_code": 819,
+              "time_zone": "America/Los_Angeles"
             },
             "postal": {
-              "code": "20149"
+              "code": "98160"
             },
             "registered_country": {
               "geoname_id": 6252001,
@@ -41710,103 +41440,17 @@
             },
             "subdivisions": [
               {
-                "geoname_id": 6254928,
-                "iso_code": "VA",
+                "geoname_id": 5815135,
+                "iso_code": "WA",
                 "names": {
-                  "de": "Virginia",
-                  "en": "Virginia",
-                  "es": "Virginia",
-                  "fr": "Virginie",
-                  "ja": "バージニア州",
-                  "pt-BR": "Virgínia",
-                  "ru": "Вирджиния",
-                  "zh-CN": "弗吉尼亚州"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "hostname": "tzm.protechts.net",
-          "ip": "136.107.192.185",
-          "geoip": {
-            "city": {
-              "geoname_id": 4140963,
-              "names": {
-                "de": "Washington",
-                "en": "Washington",
-                "es": "Washington",
-                "fr": "Washington",
-                "pt-BR": "Washington",
-                "ru": "Вашингтон",
-                "zh-CN": "华盛顿特区"
-              }
-            },
-            "continent": {
-              "code": "NA",
-              "geoname_id": 6255149,
-              "names": {
-                "de": "Nordamerika",
-                "en": "North America",
-                "es": "Norteamérica",
-                "fr": "Amérique du Nord",
-                "ja": "北アメリカ",
-                "pt-BR": "América do Norte",
-                "ru": "Северная Америка",
-                "zh-CN": "北美洲"
-              }
-            },
-            "country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            },
-            "location": {
-              "accuracy_radius": 20,
-              "latitude": 38.894,
-              "longitude": -77.0365,
-              "metro_code": 511,
-              "time_zone": "America/New_York"
-            },
-            "postal": {
-              "code": "20068"
-            },
-            "registered_country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            },
-            "subdivisions": [
-              {
-                "geoname_id": 4138106,
-                "iso_code": "DC",
-                "names": {
-                  "de": "District of Columbia",
-                  "en": "District of Columbia",
-                  "es": "Washington D.C.",
-                  "fr": "District de Columbia",
-                  "ja": "ワシントン・コロンビア特別区",
-                  "pt-BR": "Distrito de Colúmbia",
-                  "ru": "Округ Колумбия",
-                  "zh-CN": "哥伦比亚特区"
+                  "de": "Washington",
+                  "en": "Washington",
+                  "es": "Washington",
+                  "fr": "Washington",
+                  "ja": "ワシントン州",
+                  "pt-BR": "Washington",
+                  "ru": "Вашингтон",
+                  "zh-CN": "华盛顿州"
                 }
               }
             ]
@@ -41814,7 +41458,7 @@
         },
         {
           "hostname": "www.gstatic.com",
-          "ip": "142.251.154.120",
+          "ip": "142.251.151.120",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -41864,6 +41508,88 @@
                 "zh-CN": "美国"
               }
             }
+          }
+        },
+        {
+          "hostname": "tzm.protechts.net",
+          "ip": "34.83.54.242",
+          "geoip": {
+            "city": {
+              "geoname_id": 5756304,
+              "names": {
+                "en": "The Dalles",
+                "pt-BR": "City of The Dalles",
+                "ru": "Зе Даллес"
+              }
+            },
+            "continent": {
+              "code": "NA",
+              "geoname_id": 6255149,
+              "names": {
+                "de": "Nordamerika",
+                "en": "North America",
+                "es": "Norteamérica",
+                "fr": "Amérique du Nord",
+                "ja": "北アメリカ",
+                "pt-BR": "América do Norte",
+                "ru": "Северная Америка",
+                "zh-CN": "北美洲"
+              }
+            },
+            "country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            },
+            "location": {
+              "accuracy_radius": 20,
+              "latitude": 45.5999,
+              "longitude": -121.1871,
+              "metro_code": 820,
+              "time_zone": "America/Los_Angeles"
+            },
+            "postal": {
+              "code": "97058"
+            },
+            "registered_country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            },
+            "subdivisions": [
+              {
+                "geoname_id": 5744337,
+                "iso_code": "OR",
+                "names": {
+                  "de": "Oregon",
+                  "en": "Oregon",
+                  "es": "Oregón",
+                  "fr": "Oregon",
+                  "ja": "オレゴン州",
+                  "pt-BR": "Oregon",
+                  "ru": "Орегон",
+                  "zh-CN": "俄勒冈州"
+                }
+              }
+            ]
           }
         },
         {
@@ -41955,19 +41681,19 @@
         },
         {
           "hostname": "ri.px-cloud.net",
-          "ip": "140.248.149.40",
+          "ip": "151.101.21.40",
           "geoip": {
             "city": {
-              "geoname_id": 4744870,
+              "geoname_id": 5809844,
               "names": {
-                "de": "Ashburn",
-                "en": "Ashburn",
-                "es": "Ashburn",
-                "fr": "Ashburn",
-                "ja": "アッシュバーン",
-                "pt-BR": "Ashburn",
-                "ru": "Ашберн",
-                "zh-CN": "阿什本"
+                "de": "Seattle",
+                "en": "Seattle",
+                "es": "Seattle",
+                "fr": "Seattle",
+                "ja": "シアトル",
+                "pt-BR": "Seattle",
+                "ru": "Сиэтл",
+                "zh-CN": "西雅图"
               }
             },
             "continent": {
@@ -42000,13 +41726,13 @@
             },
             "location": {
               "accuracy_radius": 20,
-              "latitude": 39.0469,
-              "longitude": -77.4903,
-              "metro_code": 511,
-              "time_zone": "America/New_York"
+              "latitude": 47.6109,
+              "longitude": -122.3303,
+              "metro_code": 819,
+              "time_zone": "America/Los_Angeles"
             },
             "postal": {
-              "code": "20149"
+              "code": "98160"
             },
             "registered_country": {
               "geoname_id": 6252001,
@@ -42024,17 +41750,17 @@
             },
             "subdivisions": [
               {
-                "geoname_id": 6254928,
-                "iso_code": "VA",
+                "geoname_id": 5815135,
+                "iso_code": "WA",
                 "names": {
-                  "de": "Virginia",
-                  "en": "Virginia",
-                  "es": "Virginia",
-                  "fr": "Virginie",
-                  "ja": "バージニア州",
-                  "pt-BR": "Virgínia",
-                  "ru": "Вирджиния",
-                  "zh-CN": "弗吉尼亚州"
+                  "de": "Washington",
+                  "en": "Washington",
+                  "es": "Washington",
+                  "fr": "Washington",
+                  "ja": "ワシントン州",
+                  "pt-BR": "Washington",
+                  "ru": "Вашингтон",
+                  "zh-CN": "华盛顿州"
                 }
               }
             ]
@@ -42046,17 +41772,9 @@
     "zap": {
       "@programName": "ZAP",
       "@version": "2.17.0",
-      "@generated": "Sun, 22 Nov 2026 06:16:12",
-      "created": "2026-11-22T06:16:12.808841125Z",
+      "@generated": "Sun, 29 Nov 2026 06:32:32",
+      "created": "2026-11-29T06:32:32.979802144Z",
       "insights": [
-        {
-          "level": "Low",
-          "reason": "Warning",
-          "site": "",
-          "key": "insight.log.warn",
-          "description": "ZAP warnings logged - see the zap.log file for details",
-          "statistic": "1"
-        },
         {
           "level": "Info",
           "reason": "Informational",
@@ -42071,7 +41789,7 @@
           "site": "https://agreste.beta.gouv.fr",
           "key": "insight.code.2xx",
           "description": "Percentage of responses with status code 2xx",
-          "statistic": "78"
+          "statistic": "89"
         },
         {
           "level": "Info",
@@ -42079,7 +41797,7 @@
           "site": "https://agreste.beta.gouv.fr",
           "key": "insight.code.3xx",
           "description": "Percentage of responses with status code 3xx",
-          "statistic": "21"
+          "statistic": "10"
         },
         {
           "level": "Info",
@@ -42093,8 +41811,8 @@
           "level": "Info",
           "reason": "Informational",
           "site": "https://agreste.beta.gouv.fr",
-          "key": "insight.endpoint.ctype.image/png",
-          "description": "Percentage of endpoints with content type image/png",
+          "key": "insight.endpoint.ctype.image/svg+xml",
+          "description": "Percentage of endpoints with content type image/svg+xml",
           "statistic": "1"
         },
         {
@@ -42119,7 +41837,7 @@
           "site": "https://agreste.beta.gouv.fr",
           "key": "insight.endpoint.ctype.text/html",
           "description": "Percentage of endpoints with content type text/html",
-          "statistic": "96"
+          "statistic": "95"
         },
         {
           "level": "Info",
@@ -42151,7 +41869,7 @@
           "site": "https://agreste.beta.gouv.fr",
           "key": "insight.endpoint.total",
           "description": "Count of total endpoints",
-          "statistic": "525"
+          "statistic": "350"
         },
         {
           "level": "Info",
@@ -42159,7 +41877,7 @@
           "site": "https://agreste.beta.gouv.fr",
           "key": "insight.response.slow",
           "description": "Percentage of slow responses",
-          "statistic": "84"
+          "statistic": "100"
         }
       ],
       "site": [
@@ -42599,15 +42317,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://agreste.beta.gouv.fr",
-        "size": 5041.148,
+        "size": 5059.611,
         "nodes": 534,
-        "requests": 34,
+        "requests": 35,
         "grade": "C",
         "score": 56,
         "ges": 1.88,
         "water": 2.82,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 06:13:42.293675",
+        "date": "2026-11-29 06:29:49.647781",
         "page_type": "article"
       }
     ],
@@ -42675,11 +42393,11 @@
         "testsPassed": 7,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 22 Nov 2026 06:23:47 GMT",
+          "date": "Sun, 29 Nov 2026 06:41:30 GMT",
           "content-type": "text/html; charset=utf-8",
           "transfer-encoding": "chunked",
           "connection": "close",
-          "x-request-id": "d55d8a37-903a-498e-bfa7-a92a5da5f09a",
+          "x-request-id": "3e9e70b1-0d76-4fe6-9c20-1624838c7968",
           "x-frame-options": "DENY",
           "vary": "Cookie",
           "permissions-policy": "accelerometer=(), autoplay=(), camera=(), display-capture=(), encrypted-media=(), fullscreen=(self), geolocation=(self), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), usb=(), xr-spatial-tracking=()",
@@ -42691,8 +42409,8 @@
           "referrer-policy": "same-origin",
           "cross-origin-opener-policy": "same-origin",
           "set-cookie": [
-            "visitorid=b2673e50-b620-4843-b39d-9365f167caf0; expires=Fri, 17 Dec 2027 06:23:47 GMT; Max-Age=33696000; Path=/; SameSite=Lax; Secure",
-            "csrftoken=f08TWA8XEAyoNGCcZNkSo9atT2mJIUE6; expires=Sun, 21 Nov 2027 06:23:47 GMT; HttpOnly; Max-Age=31449600; Path=/; SameSite=Lax; Secure"
+            "visitorid=e15f074a-f729-4c5d-91ab-cc20ed27250c; expires=Fri, 24 Dec 2027 06:41:30 GMT; Max-Age=33696000; Path=/; SameSite=Lax; Secure",
+            "csrftoken=L70ZXzzemT4nNbgFmqGbghQ6dsL8VELD; expires=Sun, 28 Nov 2027 06:41:30 GMT; HttpOnly; Max-Age=31449600; Path=/; SameSite=Lax; Secure"
           ]
         }
       },
@@ -42786,7 +42504,7 @@
           "data": {
             "visitorid": {
               "domain": "nitrates.beta.gouv.fr",
-              "expires": "2027-12-17T06:23:47.000Z",
+              "expires": "2027-12-24T06:41:30.000Z",
               "max-age": 33696000,
               "path": "/",
               "port": null,
@@ -42795,7 +42513,7 @@
             },
             "csrftoken": {
               "domain": "nitrates.beta.gouv.fr",
-              "expires": "2027-11-21T06:23:47.000Z",
+              "expires": "2027-11-28T06:41:30.000Z",
               "httponly": true,
               "max-age": 31449600,
               "path": "/",
@@ -47756,10 +47474,10 @@
       "cookies": [
         {
           "name": "csrftoken",
-          "value": "eqtUr4ZYpzjIpxQr2ckbylMflMi0kb3u",
+          "value": "2B0OdeUS9pYER87EhSVVlWffpqiGY0kE",
           "domain": "nitrates.beta.gouv.fr",
           "path": "/",
-          "expires": 1826778243.420884,
+          "expires": 1827384104.517433,
           "size": 41,
           "httpOnly": true,
           "secure": true,
@@ -47771,10 +47489,10 @@
         },
         {
           "name": "visitorid",
-          "value": "9f92479d-5231-4334-b7e6-ca8e0dbebf0f",
+          "value": "59751b59-1218-43f6-ab72-aec001c2670d",
           "domain": "nitrates.beta.gouv.fr",
           "path": "/",
-          "expires": 1829024644.721508,
+          "expires": 1829630505.462439,
           "size": 45,
           "httpOnly": false,
           "secure": true,
@@ -47786,10 +47504,10 @@
         },
         {
           "name": "_pk_id.282.a839",
-          "value": "1ee27bced46ec455.1795328646.",
+          "value": "f2f8ae044dd48c24.1795934506.",
           "domain": "nitrates.beta.gouv.fr",
           "path": "/",
-          "expires": 1829283846,
+          "expires": 1829889706,
           "size": 43,
           "httpOnly": false,
           "secure": false,
@@ -47804,7 +47522,7 @@
           "value": "1",
           "domain": "nitrates.beta.gouv.fr",
           "path": "/",
-          "expires": 1795330446,
+          "expires": 1795936305,
           "size": 17,
           "httpOnly": false,
           "secure": false,
@@ -47822,20 +47540,20 @@
         "content-type": "text/html; charset=utf-8",
         "cross-origin-opener-policy": "same-origin",
         "cross-origin-resource-policy": "same-origin",
-        "date": "Sun, 22 Nov 2026 06:24:03 GMT",
+        "date": "Sun, 29 Nov 2026 06:41:44 GMT",
         "permissions-policy": "accelerometer=(), autoplay=(), camera=(), display-capture=(), encrypted-media=(), fullscreen=(self), geolocation=(self), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), usb=(), xr-spatial-tracking=()",
         "referrer-policy": "same-origin",
-        "set-cookie": "visitorid=9f92479d-5231-4334-b7e6-ca8e0dbebf0f; expires=Fri, 17 Dec 2027 06:24:03 GMT; Max-Age=33696000; Path=/; SameSite=Lax; Secure\ncsrftoken=eqtUr4ZYpzjIpxQr2ckbylMflMi0kb3u; expires=Sun, 21 Nov 2027 06:24:03 GMT; HttpOnly; Max-Age=31449600; Path=/; SameSite=Lax; Secure",
+        "set-cookie": "visitorid=59751b59-1218-43f6-ab72-aec001c2670d; expires=Fri, 24 Dec 2027 06:41:44 GMT; Max-Age=33696000; Path=/; SameSite=Lax; Secure\ncsrftoken=2B0OdeUS9pYER87EhSVVlWffpqiGY0kE; expires=Sun, 28 Nov 2027 06:41:44 GMT; HttpOnly; Max-Age=31449600; Path=/; SameSite=Lax; Secure",
         "strict-transport-security": "max-age=60; includeSubDomains; preload",
         "vary": "Cookie",
         "x-content-type-options": "nosniff",
         "x-frame-options": "DENY",
-        "x-request-id": "7d77c262-d41f-4b06-ae21-b09c723aa7f0"
+        "x-request-id": "d368c0b4-575b-4fc4-bd7b-f64cdddf8158"
       },
       "endpoints": [
         {
           "hostname": "nitrates.beta.gouv.fr",
-          "ip": "148.253.96.193",
+          "ip": "80.247.13.145",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -47951,8 +47669,8 @@
     "zap": {
       "@programName": "ZAP",
       "@version": "2.17.0",
-      "@generated": "Sun, 22 Nov 2026 06:21:37",
-      "created": "2026-11-22T06:21:37.553383010Z",
+      "@generated": "Sun, 29 Nov 2026 06:39:42",
+      "created": "2026-11-29T06:39:42.939527573Z",
       "insights": [
         {
           "level": "Info",
@@ -47990,14 +47708,6 @@
           "level": "Info",
           "reason": "Informational",
           "site": "https://nitrates.beta.gouv.fr",
-          "key": "insight.endpoint.ctype.application/xml",
-          "description": "Percentage of endpoints with content type application/xml",
-          "statistic": "1"
-        },
-        {
-          "level": "Info",
-          "reason": "Informational",
-          "site": "https://nitrates.beta.gouv.fr",
           "key": "insight.endpoint.ctype.image/png",
           "description": "Percentage of endpoints with content type image/png",
           "statistic": "1"
@@ -48009,14 +47719,6 @@
           "key": "insight.endpoint.ctype.image/svg+xml",
           "description": "Percentage of endpoints with content type image/svg+xml",
           "statistic": "7"
-        },
-        {
-          "level": "Info",
-          "reason": "Informational",
-          "site": "https://nitrates.beta.gouv.fr",
-          "key": "insight.endpoint.ctype.image/x-icon",
-          "description": "Percentage of endpoints with content type image/x-icon",
-          "statistic": "1"
         },
         {
           "level": "Info",
@@ -48046,14 +47748,6 @@
           "level": "Info",
           "reason": "Informational",
           "site": "https://nitrates.beta.gouv.fr",
-          "key": "insight.endpoint.ctype.text/plain",
-          "description": "Percentage of endpoints with content type text/plain",
-          "statistic": "1"
-        },
-        {
-          "level": "Info",
-          "reason": "Informational",
-          "site": "https://nitrates.beta.gouv.fr",
           "key": "insight.endpoint.method.GET",
           "description": "Percentage of endpoints with method GET",
           "statistic": "100"
@@ -48072,7 +47766,7 @@
           "site": "https://nitrates.beta.gouv.fr",
           "key": "insight.response.slow",
           "description": "Percentage of slow responses",
-          "statistic": "100"
+          "statistic": "12"
         }
       ],
       "site": [
@@ -48174,13 +47868,6 @@
               "desc": "<p>The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.</p>"
             },
             {
-              "name": "Non-Storable Content",
-              "riskcode": "0",
-              "confidence": "2",
-              "riskdesc": "Informational (Medium)",
-              "desc": "<p>The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.</p>"
-            },
-            {
               "name": "Re-examine Cache-control Directives",
               "riskcode": "0",
               "confidence": "1",
@@ -48239,7 +47926,7 @@
       {
         "requestedUrl": "https://nitrates.beta.gouv.fr/",
         "finalUrl": "https://nitrates.beta.gouv.fr/",
-        "fetchTime": "2026-11-08T05:43:17.132Z",
+        "fetchTime": "2026-11-29T06:41:03.605Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -48302,53 +47989,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 2458,
+            "numericValue": 2427,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 2458,
-                  "firstMeaningfulPaint": 2458,
-                  "largestContentfulPaint": 3358,
-                  "interactive": 2458,
-                  "speedIndex": 2485,
+                  "firstContentfulPaint": 2427,
+                  "firstMeaningfulPaint": 2427,
+                  "largestContentfulPaint": 3327,
+                  "interactive": 2427,
+                  "speedIndex": 2427,
                   "totalBlockingTime": 0,
                   "maxPotentialFID": 16,
-                  "cumulativeLayoutShift": 0.004348068237304687,
-                  "cumulativeLayoutShiftMainFrame": 0.004348068237304687,
-                  "totalCumulativeLayoutShift": 0.004348068237304687,
+                  "cumulativeLayoutShift": 0.004633870442708334,
+                  "cumulativeLayoutShiftMainFrame": 0.004633870442708334,
+                  "totalCumulativeLayoutShift": 0.004633870442708334,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 235408700,
+                  "observedTimeOriginTs": 254640429,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 235408700,
-                  "observedFirstPaint": 787,
-                  "observedFirstPaintTs": 236195208,
-                  "observedFirstContentfulPaint": 787,
-                  "observedFirstContentfulPaintTs": 236195208,
-                  "observedFirstContentfulPaintAllFrames": 787,
-                  "observedFirstContentfulPaintAllFramesTs": 236195208,
-                  "observedFirstMeaningfulPaint": 787,
-                  "observedFirstMeaningfulPaintTs": 236195208,
-                  "observedLargestContentfulPaint": 787,
-                  "observedLargestContentfulPaintTs": 236195208,
-                  "observedLargestContentfulPaintAllFrames": 787,
-                  "observedLargestContentfulPaintAllFramesTs": 236195208,
-                  "observedTraceEnd": 7622,
-                  "observedTraceEndTs": 243030835,
-                  "observedLoad": 1747,
-                  "observedLoadTs": 237155342,
+                  "observedNavigationStartTs": 254640429,
+                  "observedFirstPaint": 710,
+                  "observedFirstPaintTs": 255350590,
+                  "observedFirstContentfulPaint": 710,
+                  "observedFirstContentfulPaintTs": 255350590,
+                  "observedFirstContentfulPaintAllFrames": 710,
+                  "observedFirstContentfulPaintAllFramesTs": 255350590,
+                  "observedFirstMeaningfulPaint": 710,
+                  "observedFirstMeaningfulPaintTs": 255350590,
+                  "observedLargestContentfulPaint": 710,
+                  "observedLargestContentfulPaintTs": 255350590,
+                  "observedLargestContentfulPaintAllFrames": 710,
+                  "observedLargestContentfulPaintAllFramesTs": 255350590,
+                  "observedTraceEnd": 3690,
+                  "observedTraceEndTs": 258330456,
+                  "observedLoad": 1294,
+                  "observedLoadTs": 255934164,
                   "observedDomContentLoaded": 0,
-                  "observedDomContentLoadedTs": 235409164,
-                  "observedCumulativeLayoutShift": 0.004348068237304687,
-                  "observedCumulativeLayoutShiftMainFrame": 0.004348068237304687,
-                  "observedTotalCumulativeLayoutShift": 0.004348068237304687,
-                  "observedFirstVisualChange": 786,
-                  "observedFirstVisualChangeTs": 236194700,
-                  "observedLastVisualChange": 1403,
-                  "observedLastVisualChangeTs": 236811700,
-                  "observedSpeedIndex": 812,
-                  "observedSpeedIndexTs": 236220924
+                  "observedDomContentLoadedTs": 254640731,
+                  "observedCumulativeLayoutShift": 0.004633870442708334,
+                  "observedCumulativeLayoutShiftMainFrame": 0.004633870442708334,
+                  "observedTotalCumulativeLayoutShift": 0.004633870442708334,
+                  "observedFirstVisualChange": 710,
+                  "observedFirstVisualChangeTs": 255350429,
+                  "observedLastVisualChange": 1335,
+                  "observedLastVisualChangeTs": 255975429,
+                  "observedSpeedIndex": 737,
+                  "observedSpeedIndexTs": 255377038
                 },
                 {
                   "lcpInvalidated": false
@@ -48370,19 +48057,19 @@
                   "numScripts": 35,
                   "numStylesheets": 14,
                   "numFonts": 4,
-                  "numTasks": 71,
+                  "numTasks": 75,
                   "numTasksOver10ms": 1,
                   "numTasksOver25ms": 0,
                   "numTasksOver50ms": 0,
                   "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
-                  "rtt": 85.906,
-                  "throughput": 13927120.882257877,
-                  "maxRtt": 100.41099999999994,
-                  "maxServerLatency": 169.70399999999998,
-                  "totalByteWeight": 1902342,
-                  "totalTaskTime": 20.915999999999993,
-                  "mainDocumentTransferSize": 18123
+                  "rtt": 81.346,
+                  "throughput": 23884241.567253124,
+                  "maxRtt": 90.935,
+                  "maxServerLatency": 87.89099999999999,
+                  "totalByteWeight": 1902347,
+                  "totalTaskTime": 17.602999999999994,
+                  "mainDocumentTransferSize": 18042
                 }
               ]
             }
@@ -48486,7 +48173,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://nitrates.beta.gouv.fr",
-        "size": 3951.163,
+        "size": 3951.129,
         "nodes": 542,
         "requests": 84,
         "grade": "D",
@@ -48494,7 +48181,7 @@
         "ges": 2.1,
         "water": 3.15,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 06:19:57.916055",
+        "date": "2026-11-29 06:38:15.716091",
         "page_type": "website"
       }
     ],
@@ -48562,20 +48249,20 @@
         "testsPassed": 9,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 22 Nov 2026 06:30:00 GMT",
+          "date": "Sun, 29 Nov 2026 06:43:13 GMT",
           "server": "Apache",
           "strict-transport-security": "max-age=31536000; includeSubDomains",
           "x-frame-options": "SAMEORIGIN",
           "x-content-type-options": "nosniff",
           "content-security-policy": "default-src 'self' *.gouv.fr *.services.clever-cloud.com;         font-src 'self' https://data.geopf.fr;         script-src 'self' *.gouv.fr https://cdn.jsdelivr.net/ 'unsafe-eval';         style-src 'self' https://cdn.jsdelivr.net/;         img-src 'self' *.services.clever-cloud.com data: *.nasa.gov https://mirrors.creativecommons.org;         connect-src 'self' *.gouv.fr https://api.iconify.design https://api.unisvg.com https://api.simplesvg.com;",
-          "last-modified": "Fri, 20 Nov 2026 02:09:13 GMT",
-          "etag": "\"416-660abbb03214e-gzip\"",
+          "last-modified": "Fri, 27 Nov 2026 13:06:31 GMT",
+          "etag": "\"416-66141ba9c5c18-gzip\"",
           "accept-ranges": "bytes",
           "vary": "Accept-Encoding",
-          "content-length": "448",
+          "content-length": "450",
           "connection": "close",
           "content-type": "text/html",
-          "sozu-id": "01M80Z511N32WKDBMSFV3F5RM6"
+          "sozu-id": "01M8K0P8M107M5PRNAYH80R5SJ"
         }
       },
       "tests": {
@@ -48724,7 +48411,7 @@
       "uptime": 100,
       "down": false,
       "down_since": null,
-      "up_since": "2026-10-24T10:20:33Z",
+      "up_since": "2026-11-22T19:48:57Z",
       "error": null,
       "period": 300,
       "string_match": "",
@@ -48734,8 +48421,8 @@
         "email:1508416928",
         "email:15495750"
       ],
-      "last_check_at": "2026-11-22T06:40:28Z",
-      "next_check_at": "2026-11-22T06:45:26Z",
+      "last_check_at": "2026-11-29T06:43:10Z",
+      "next_check_at": "2026-11-29T06:48:08Z",
       "created_at": "2026-09-14T14:51:19Z",
       "mute_until": null,
       "last_status": 200,
@@ -48754,8 +48441,8 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-11-22T06:30:33Z",
-        "expires_at": "2026-12-21T07:26:24Z",
+        "tested_at": "2026-11-29T05:58:21Z",
+        "expires_at": "2027-02-27T03:51:21Z",
         "valid": true,
         "error": null,
         "cert": {
@@ -48764,26 +48451,26 @@
           "san": [],
           "issuer": "YR2",
           "issuer_org": "Let's Encrypt",
-          "from": "2026-09-22T07:26:25Z",
-          "to": "2026-12-21T07:26:24Z",
+          "from": "2026-11-29T03:51:22Z",
+          "to": "2027-02-27T03:51:21Z",
           "algorithm": "SHA-256 with RSA encryption"
         }
       },
       "domain": {
-        "tested_at": "2026-11-21T09:34:30Z",
+        "tested_at": "2026-11-28T13:35:28Z",
         "expires_at": "2098-12-31T23:00:00Z",
-        "remaining_days": 26337,
+        "remaining_days": 26330,
         "source": "RDAP"
       },
       "metrics": {
         "apdex": 1,
         "timings": {
           "redirect": 0,
-          "namelookup": 19,
-          "connection": 15,
-          "handshake": 18,
-          "response": 21,
-          "total": 73
+          "namelookup": 21,
+          "connection": 17,
+          "handshake": 21,
+          "response": 20,
+          "total": 78
         }
       },
       "uptimeGrade": "A",
@@ -48792,7 +48479,7 @@
     "nmap": {
       "host": "sylvasan.beta.gouv.fr",
       "protocol": "tcp",
-      "closed_ports": "985",
+      "closed_ports": "984",
       "open_ports": [
         {
           "service": {
@@ -48861,6 +48548,13 @@
         },
         {
           "service": {
+            "name": "activesync",
+            "id": "5679",
+            "vulnerabilities": []
+          }
+        },
+        {
+          "service": {
             "name": "vnc-http-1",
             "id": "5801",
             "vulnerabilities": []
@@ -48872,7 +48566,14 @@
             "product": "nginx",
             "id": "5907",
             "version": "1.31.8",
-            "vulnerabilities": []
+            "vulnerabilities": [
+              {
+                "id": "NGINX:CVE-2026-132779",
+                "type": "nginx",
+                "is_exploit": "false",
+                "cvss": "6.9"
+              }
+            ]
           }
         },
         {
@@ -48904,7 +48605,7 @@
           }
         }
       ],
-      "grade": "B"
+      "grade": "C"
     },
     "dependabot": {
       "totalCount": 0,
@@ -48940,10 +48641,10 @@
       "cookies": [
         {
           "name": "csrftoken",
-          "value": "OR3jWgEZrZ9lL5hB3lrp0VCfhv4APjxq",
+          "value": "jYK3iNNlnIDuv6CL7utg2A7zkb2CDjtT",
           "domain": "sylvasan.beta.gouv.fr",
           "path": "/",
-          "expires": 1826778617.717432,
+          "expires": 1827384207.38827,
           "size": 41,
           "httpOnly": false,
           "secure": true,
@@ -48958,15 +48659,15 @@
         "accept-ranges": "bytes",
         "connection": "Keep-Alive",
         "content-encoding": "gzip",
-        "content-length": "448",
+        "content-length": "450",
         "content-security-policy": "default-src 'self' *.gouv.fr *.services.clever-cloud.com;         font-src 'self' https://data.geopf.fr;         script-src 'self' *.gouv.fr https://cdn.jsdelivr.net/ 'unsafe-eval';         style-src 'self' https://cdn.jsdelivr.net/;         img-src 'self' *.services.clever-cloud.com data: *.nasa.gov https://mirrors.creativecommons.org;         connect-src 'self' *.gouv.fr https://api.iconify.design https://api.unisvg.com https://api.simplesvg.com;",
         "content-type": "text/html",
-        "date": "Sun, 22 Nov 2026 06:30:16 GMT",
-        "etag": "\"416-660abbb03214e-gzip\"",
+        "date": "Sun, 29 Nov 2026 06:43:26 GMT",
+        "etag": "\"416-66141ba9c5c18-gzip\"",
         "keep-alive": "timeout=5, max=100",
-        "last-modified": "Fri, 20 Nov 2026 02:09:13 GMT",
+        "last-modified": "Fri, 27 Nov 2026 13:06:31 GMT",
         "server": "Apache",
-        "sozu-id": "01M80Z5H1G6H7N3GRWB864XKNJ",
+        "sozu-id": "01M8K0PN0MR8J2QPGAAZTTRJBY",
         "strict-transport-security": "max-age=31536000; includeSubDomains",
         "vary": "Accept-Encoding",
         "x-content-type-options": "nosniff",
@@ -48975,7 +48676,7 @@
       "endpoints": [
         {
           "hostname": "sylvasan.beta.gouv.fr",
-          "ip": "91.208.207.221",
+          "ip": "91.208.207.223",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -49031,7 +48732,7 @@
         },
         {
           "hostname": "api.iconify.design",
-          "ip": "104.26.13.204",
+          "ip": "104.26.12.204",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -49051,7 +48752,7 @@
         },
         {
           "hostname": "mirrors.creativecommons.org",
-          "ip": "104.20.5.134",
+          "ip": "104.20.6.134",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -49075,8 +48776,8 @@
     "zap": {
       "@programName": "ZAP",
       "@version": "2.17.0",
-      "@generated": "Sun, 22 Nov 2026 06:27:47",
-      "created": "2026-11-22T06:27:47.290919779Z",
+      "@generated": "Sun, 29 Nov 2026 06:41:10",
+      "created": "2026-11-29T06:41:10.305173510Z",
       "insights": [
         {
           "level": "Low",
@@ -49156,7 +48857,7 @@
           "site": "https://sylvasan.beta.gouv.fr",
           "key": "insight.response.slow",
           "description": "Percentage of slow responses",
-          "statistic": "80"
+          "statistic": "73"
         }
       ],
       "site": [
@@ -49547,7 +49248,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://sylvasan.beta.gouv.fr",
-        "size": 1691.27,
+        "size": 1691.274,
         "nodes": 146,
         "requests": 24,
         "grade": "B",
@@ -49555,7 +49256,7 @@
         "ges": 1.42,
         "water": 2.13,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 06:26:08.745269",
+        "date": "2026-11-29 06:39:39.739134",
         "page_type": null
       }
     ],
@@ -49570,8 +49271,8 @@
       "apdexGrade": "A",
       "uptime": 100,
       "uptimeGrade": "A",
-      "nmapGrade": "B",
-      "nmapOpenPortsCount": 15,
+      "nmapGrade": "C",
+      "nmapOpenPortsCount": 16,
       "nmapOpenPortsGrade": "F",
       "dependabotGrade": "A",
       "dependabotCount": 0,
