@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
-	"@version": "2.17.0",
-	"@generated": "Sun, 29 Nov 2026 06:31:25",
-	"created": "2026-11-29T06:31:25.220882886Z",
+	"@version": "2.17.1",
+	"@generated": "Sun, 6 Dec 2026 06:41:19",
+	"created": "2026-12-06T06:41:19.029875713Z",
 	"insights":[
 		{
 			"level": "Low",
@@ -10,7 +10,7 @@
 			"site": "",
 			"key": "insight.log.warn",
 			"description": "ZAP warnings logged - see the zap.log file for details",
-			"statistic": "2"
+			"statistic": "3"
 		},
 		{
 			"level": "Low",
@@ -18,7 +18,7 @@
 			"site": "https://aides-agri.beta.gouv.fr",
 			"key": "insight.response.slow",
 			"description": "Percentage of slow responses",
-			"statistic": "97"
+			"statistic": "100"
 		},
 		{
 			"level": "Info",
@@ -26,7 +26,7 @@
 			"site": "https://aides-agri.beta.gouv.fr",
 			"key": "insight.code.2xx",
 			"description": "Percentage of responses with status code 2xx",
-			"statistic": "98"
+			"statistic": "96"
 		},
 		{
 			"level": "Info",
@@ -42,7 +42,7 @@
 			"site": "https://aides-agri.beta.gouv.fr",
 			"key": "insight.code.4xx",
 			"description": "Percentage of responses with status code 4xx",
-			"statistic": "1"
+			"statistic": "2"
 		},
 		{
 			"level": "Info",
@@ -50,7 +50,7 @@
 			"site": "https://aides-agri.beta.gouv.fr",
 			"key": "insight.endpoint.ctype.application/octet-stream",
 			"description": "Percentage of endpoints with content type application/octet-stream",
-			"statistic": "1"
+			"statistic": "2"
 		},
 		{
 			"level": "Info",
@@ -58,7 +58,7 @@
 			"site": "https://aides-agri.beta.gouv.fr",
 			"key": "insight.endpoint.ctype.application/xml",
 			"description": "Percentage of endpoints with content type application/xml",
-			"statistic": "1"
+			"statistic": "2"
 		},
 		{
 			"level": "Info",
@@ -82,7 +82,7 @@
 			"site": "https://aides-agri.beta.gouv.fr",
 			"key": "insight.endpoint.ctype.image/x-icon",
 			"description": "Percentage of endpoints with content type image/x-icon",
-			"statistic": "1"
+			"statistic": "2"
 		},
 		{
 			"level": "Info",
@@ -114,7 +114,7 @@
 			"site": "https://aides-agri.beta.gouv.fr",
 			"key": "insight.endpoint.ctype.text/plain",
 			"description": "Percentage of endpoints with content type text/plain",
-			"statistic": "1"
+			"statistic": "2"
 		},
 		{
 			"level": "Info",
@@ -130,7 +130,7 @@
 			"site": "https://aides-agri.beta.gouv.fr",
 			"key": "insight.endpoint.total",
 			"description": "Count of total endpoints",
-			"statistic": "848"
+			"statistic": "762"
 		}
 	],
 	"site":[ 
@@ -151,7 +151,7 @@
 					"desc": "<p>No Anti-CSRF tokens were found in a HTML submission form.</p><p>A cross-site request forgery is an attack that involves forcing a victim to send an HTTP request to a target destination without their knowledge or intent in order to perform an action as the victim. The underlying cause is application functionality using predictable URL/form actions in a repeatable way. The nature of the attack is that CSRF exploits the trust that a web site has for a user. By contrast, cross-site scripting (XSS) exploits the trust that a user has for a web site. Like XSS, CSRF attacks are not necessarily cross-site, but they can be. Cross-site request forgery is also known as CSRF, XSRF, one-click attack, session riding, confused deputy, and sea surf.</p><p></p><p>CSRF attacks are effective in a number of situations, including:</p><p>    * The victim has an active session on the target site.</p><p>    * The victim is authenticated via HTTP auth on the target site.</p><p>    * The victim is on the same local network as the target site.</p><p></p><p>CSRF has primarily been used to perform an action against a target site using the victim's privileges, but recent techniques have been discovered to disclose information by gaining access to the response. The risk of information disclosure is dramatically increased when the target site is vulnerable to XSS, because XSS can be used as a platform for CSRF, allowing the attack to operate within the bounds of the same-origin policy.</p>",
 					"instances":[ 
 						{
-							"id": "139",
+							"id": "130",
 							"uri": "https://aides-agri.beta.gouv.fr/aides",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides",
 							"method": "GET",
@@ -161,9 +161,9 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"\" ]."
 						},
 						{
-							"id": "173",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?complements=ZAP&email=zaproxy%40example.com&optin-user-research=on&themes=4",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (complements,email,optin-user-research,themes)",
+							"id": "171",
+							"uri": "https://aides-agri.beta.gouv.fr/aides?complements=ZAP&email=zaproxy%40example.com&optin-user-research=on",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (complements,email,optin-user-research)",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -171,8 +171,8 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"\" ]."
 						},
 						{
-							"id": "168",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?departement=01&filieres=1&profil=None&sujets=1&themes=4&tri=cloture&voir_fermees=on",
+							"id": "170",
+							"uri": "https://aides-agri.beta.gouv.fr/aides?departement=01&filieres=1&profil=None&sujets=1&themes=2&tri=cloture&voir_fermees=on",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (departement,filieres,profil,sujets,themes,tri,voir_fermees)",
 							"method": "GET",
 							"param": "",
@@ -181,8 +181,8 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"\" ]."
 						},
 						{
-							"id": "119",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?themes=4",
+							"id": "133",
+							"uri": "https://aides-agri.beta.gouv.fr/aides?themes=2",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (themes)",
 							"method": "GET",
 							"param": "",
@@ -191,9 +191,9 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"\" ]."
 						},
 						{
-							"id": "176",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?themes=4&usefulness=0",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (themes,usefulness)",
+							"id": "174",
+							"uri": "https://aides-agri.beta.gouv.fr/aides?usefulness=0",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (usefulness)",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -202,13 +202,13 @@
 						}
 					],
 					"count": "5",
-					"systemic": false,
+					"systemic": true,
 					"solution": "<p>Phase: Architecture and Design</p><p>Use a vetted library or framework that does not allow this weakness to occur or provides constructs that make this weakness easier to avoid.</p><p>For example, use anti-CSRF packages such as the OWASP CSRFGuard.</p><p></p><p>Phase: Implementation</p><p>Ensure that your application is free of cross-site scripting issues, because most CSRF defenses can be bypassed using attacker-controlled script.</p><p></p><p>Phase: Architecture and Design</p><p>Generate a unique nonce for each form, place the nonce into the form, and verify the nonce upon receipt of the form. Be sure that the nonce is not predictable (CWE-330).</p><p>Note that this can be bypassed using XSS.</p><p></p><p>Identify especially dangerous operations. When the user performs a dangerous operation, send a separate confirmation request to ensure that the user intended to perform that operation.</p><p>Note that this can be bypassed using XSS.</p><p></p><p>Use the ESAPI Session Management control.</p><p>This control includes a component for CSRF.</p><p></p><p>Do not use the GET method for any request that triggers a state change.</p><p></p><p>Phase: Implementation</p><p>Check the HTTP Referer header to see if the request originated from an expected page. This could break legitimate functionality, because users or proxies may have disabled sending the Referer for privacy reasons.</p>",
 					"otherinfo": "<p>No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"\" ].</p>",
 					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html</p><p>https://cwe.mitre.org/data/definitions/352.html</p>",
 					"cweid": "352",
 					"wascid": "9",
-					"sourceid": "253"
+					"sourceid": "214"
 				},
 				{
 					"pluginid": "10055",
@@ -221,53 +221,53 @@
 					"desc": "<p>The Content Security Policy fails to define one of the directives that has no fallback. Missing/excluding them is the same as allowing anything.</p>",
 					"instances":[ 
 						{
-							"id": "11",
+							"id": "24",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
 							"param": "Content-Security-Policy",
 							"attack": "",
-							"evidence": "script-src 'self' stats.beta.gouv.fr 'nonce-BxVq5J5aTbmoKr8yFtWb3g=='; default-src 'self'; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; frame-src https://tube.numerique.gouv.fr; img-src 'self' data:; style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-BxVq5J5aTbmoKr8yFtWb3g=='; font-src 'self' maxcdn.bootstrapcdn.com; form-action 'self'; frame-ancestors 'self'",
+							"evidence": "default-src 'self'; style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-PE3o1eUmiA8DFEm8rJHDFA=='; frame-src https://tube.numerique.gouv.fr; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; script-src 'self' stats.beta.gouv.fr 'nonce-PE3o1eUmiA8DFEm8rJHDFA=='; form-action 'self'; frame-ancestors 'self'; img-src 'self' data:; font-src 'self' maxcdn.bootstrapcdn.com",
 							"otherinfo": "The directive(s): base-uri is/are among the directives that do not fallback to default-src."
 						},
 						{
-							"id": "56",
-							"uri": "https://aides-agri.beta.gouv.fr",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
-							"method": "GET",
-							"param": "Content-Security-Policy",
-							"attack": "",
-							"evidence": "style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-jcciy5AV7zN5FiGL8P680w=='; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; font-src 'self' maxcdn.bootstrapcdn.com; frame-ancestors 'self'; script-src 'self' stats.beta.gouv.fr 'nonce-jcciy5AV7zN5FiGL8P680w=='; form-action 'self'; img-src 'self' data:; default-src 'self'; frame-src https://tube.numerique.gouv.fr",
-							"otherinfo": "The directive(s): base-uri is/are among the directives that do not fallback to default-src."
-						},
-						{
-							"id": "62",
+							"id": "27",
 							"uri": "https://aides-agri.beta.gouv.fr/",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
 							"method": "GET",
 							"param": "Content-Security-Policy",
 							"attack": "",
-							"evidence": "script-src 'self' stats.beta.gouv.fr 'nonce-yunDdXUUfZtCwKe+kdRapQ=='; default-src 'self'; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; frame-src https://tube.numerique.gouv.fr; img-src 'self' data:; style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-yunDdXUUfZtCwKe+kdRapQ=='; font-src 'self' maxcdn.bootstrapcdn.com; form-action 'self'; frame-ancestors 'self'",
+							"evidence": "frame-ancestors 'self'; script-src 'self' stats.beta.gouv.fr 'nonce-ptSrPtUwxU0Pvl/2mIrYUQ=='; form-action 'self'; frame-src https://tube.numerique.gouv.fr; img-src 'self' data:; style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-ptSrPtUwxU0Pvl/2mIrYUQ=='; font-src 'self' maxcdn.bootstrapcdn.com; default-src 'self'; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net",
 							"otherinfo": "The directive(s): base-uri is/are among the directives that do not fallback to default-src."
 						},
 						{
-							"id": "54",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/declaration-accessibilite",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/declaration-accessibilite",
+							"id": "21",
+							"uri": "https://aides-agri.beta.gouv.fr/etape",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
 							"param": "Content-Security-Policy",
 							"attack": "",
-							"evidence": "script-src 'self' stats.beta.gouv.fr 'nonce-UCB92KK71BS3nyW/sh2KOQ=='; default-src 'self'; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; frame-src https://tube.numerique.gouv.fr; img-src 'self' data:; style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-UCB92KK71BS3nyW/sh2KOQ=='; font-src 'self' maxcdn.bootstrapcdn.com; form-action 'self'; frame-ancestors 'self'",
+							"evidence": "default-src 'self'; style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-xM81bSDWXSbBuD8wNHeZjQ=='; frame-src https://tube.numerique.gouv.fr; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; script-src 'self' stats.beta.gouv.fr 'nonce-xM81bSDWXSbBuD8wNHeZjQ=='; form-action 'self'; frame-ancestors 'self'; img-src 'self' data:; font-src 'self' maxcdn.bootstrapcdn.com",
 							"otherinfo": "The directive(s): base-uri is/are among the directives that do not fallback to default-src."
 						},
 						{
-							"id": "69",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/mentions-legales",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/mentions-legales",
+							"id": "50",
+							"uri": "https://aides-agri.beta.gouv.fr/resultats",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/resultats",
 							"method": "GET",
 							"param": "Content-Security-Policy",
 							"attack": "",
-							"evidence": "style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-y77sX0WdKSfIH9J8GmEKrQ=='; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; font-src 'self' maxcdn.bootstrapcdn.com; frame-ancestors 'self'; script-src 'self' stats.beta.gouv.fr 'nonce-y77sX0WdKSfIH9J8GmEKrQ=='; form-action 'self'; img-src 'self' data:; default-src 'self'; frame-src https://tube.numerique.gouv.fr",
+							"evidence": "default-src 'self'; style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-LH5Zo1h/krGog6zLkcobWQ=='; frame-src https://tube.numerique.gouv.fr; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; script-src 'self' stats.beta.gouv.fr 'nonce-LH5Zo1h/krGog6zLkcobWQ=='; form-action 'self'; frame-ancestors 'self'; img-src 'self' data:; font-src 'self' maxcdn.bootstrapcdn.com",
+							"otherinfo": "The directive(s): base-uri is/are among the directives that do not fallback to default-src."
+						},
+						{
+							"id": "47",
+							"uri": "https://aides-agri.beta.gouv.fr/trouver-ma-commune",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/trouver-ma-commune",
+							"method": "GET",
+							"param": "Content-Security-Policy",
+							"attack": "",
+							"evidence": "default-src 'self'; style-src 'self' stats.beta.gouv.fr maxcdn.bootstrapcdn.com 'nonce-WsBDFIKPMmv67Hc5dt8qzQ=='; frame-src https://tube.numerique.gouv.fr; connect-src 'self' stats.beta.gouv.fr sentry.incubateur.net; script-src 'self' stats.beta.gouv.fr 'nonce-WsBDFIKPMmv67Hc5dt8qzQ=='; form-action 'self'; frame-ancestors 'self'; img-src 'self' data:; font-src 'self' maxcdn.bootstrapcdn.com",
 							"otherinfo": "The directive(s): base-uri is/are among the directives that do not fallback to default-src."
 						}
 					],
@@ -291,7 +291,7 @@
 					"desc": "<p>Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.</p>",
 					"instances":[ 
 						{
-							"id": "40",
+							"id": "5",
 							"uri": "https://aides-agri.beta.gouv.fr/robots.txt",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/robots.txt",
 							"method": "GET",
@@ -301,7 +301,7 @@
 							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
 						},
 						{
-							"id": "96",
+							"id": "113",
 							"uri": "https://aides-agri.beta.gouv.fr/static/dsfr/dist/favicon/apple-touch-icon.09be1cc5f435.png",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/dsfr\/dist\/favicon\/apple-touch-icon.09be1cc5f435.png",
 							"method": "GET",
@@ -311,7 +311,7 @@
 							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
 						},
 						{
-							"id": "103",
+							"id": "120",
 							"uri": "https://aides-agri.beta.gouv.fr/static/dsfr/dist/favicon/favicon.643092a0caac.ico",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/dsfr\/dist\/favicon\/favicon.643092a0caac.ico",
 							"method": "GET",
@@ -321,7 +321,7 @@
 							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
 						},
 						{
-							"id": "99",
+							"id": "116",
 							"uri": "https://aides-agri.beta.gouv.fr/static/dsfr/dist/favicon/favicon.7718992eb76d.svg",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/dsfr\/dist\/favicon\/favicon.7718992eb76d.svg",
 							"method": "GET",
@@ -331,7 +331,7 @@
 							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
 						},
 						{
-							"id": "107",
+							"id": "121",
 							"uri": "https://aides-agri.beta.gouv.fr/static/dsfr/dist/favicon/manifest.0c3ee350fbfb.webmanifest",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/dsfr\/dist\/favicon\/manifest.0c3ee350fbfb.webmanifest",
 							"method": "GET",
@@ -348,7 +348,7 @@
 					"reference": "<p>https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy</p>",
 					"cweid": "264",
 					"wascid": "14",
-					"sourceid": "40"
+					"sourceid": "6"
 				},
 				{
 					"pluginid": "10010",
@@ -361,7 +361,7 @@
 					"desc": "<p>A cookie has been set without the HttpOnly flag, which means that the cookie can be accessed by JavaScript. If a malicious script can be run on this page then the cookie will be accessible and can be transmitted to another site. If this is a session cookie then session hijacking may be possible.</p>",
 					"instances":[ 
 						{
-							"id": "12",
+							"id": "25",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -371,7 +371,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "65",
+							"id": "28",
 							"uri": "https://aides-agri.beta.gouv.fr/",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
 							"method": "GET",
@@ -381,9 +381,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "86",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/a-propos",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/a-propos",
+							"id": "22",
+							"uri": "https://aides-agri.beta.gouv.fr/etape",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
 							"param": "csrftoken",
 							"attack": "",
@@ -391,9 +391,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "64",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/declaration-accessibilite",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/declaration-accessibilite",
+							"id": "51",
+							"uri": "https://aides-agri.beta.gouv.fr/resultats",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/resultats",
 							"method": "GET",
 							"param": "csrftoken",
 							"attack": "",
@@ -401,9 +401,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "70",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/mentions-legales",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/mentions-legales",
+							"id": "48",
+							"uri": "https://aides-agri.beta.gouv.fr/trouver-ma-commune",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/trouver-ma-commune",
 							"method": "GET",
 							"param": "csrftoken",
 							"attack": "",
@@ -415,7 +415,7 @@
 					"systemic": true,
 					"solution": "<p>Ensure that the HttpOnly flag is set for all cookies.</p>",
 					"otherinfo": "",
-					"reference": "<p>https://owasp.org/www-community/HttpOnly</p>",
+					"reference": "<p>https://community.owasp.org/HttpOnly</p>",
 					"cweid": "1004",
 					"wascid": "13",
 					"sourceid": "1"
@@ -431,7 +431,7 @@
 					"desc": "<p>Cross-Origin-Embedder-Policy header is a response header that prevents a document from loading any cross-origin resources that don't explicitly grant the document permission (using CORP or CORS).</p>",
 					"instances":[ 
 						{
-							"id": "9",
+							"id": "40",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -441,7 +441,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "43",
+							"id": "37",
 							"uri": "https://aides-agri.beta.gouv.fr/",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
 							"method": "GET",
@@ -451,7 +451,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "50",
+							"id": "112",
+							"uri": "https://aides-agri.beta.gouv.fr/pages/cgu",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/cgu",
+							"method": "GET",
+							"param": "Cross-Origin-Embedder-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "109",
 							"uri": "https://aides-agri.beta.gouv.fr/pages/declaration-accessibilite",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/declaration-accessibilite",
 							"method": "GET",
@@ -461,17 +471,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "63",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/mentions-legales",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/mentions-legales",
-							"method": "GET",
-							"param": "Cross-Origin-Embedder-Policy",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": ""
-						},
-						{
-							"id": "37",
+							"id": "54",
 							"uri": "https://aides-agri.beta.gouv.fr/sitemap.xml",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/sitemap.xml",
 							"method": "GET",
@@ -501,7 +501,7 @@
 					"desc": "<p>Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.</p>",
 					"instances":[ 
 						{
-							"id": "8",
+							"id": "39",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -511,7 +511,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "41",
+							"id": "36",
 							"uri": "https://aides-agri.beta.gouv.fr/",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
 							"method": "GET",
@@ -521,7 +521,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "49",
+							"id": "111",
+							"uri": "https://aides-agri.beta.gouv.fr/pages/cgu",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/cgu",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "108",
 							"uri": "https://aides-agri.beta.gouv.fr/pages/declaration-accessibilite",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/declaration-accessibilite",
 							"method": "GET",
@@ -531,17 +541,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "61",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/mentions-legales",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/mentions-legales",
-							"method": "GET",
-							"param": "Cross-Origin-Resource-Policy",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": ""
-						},
-						{
-							"id": "34",
+							"id": "53",
 							"uri": "https://aides-agri.beta.gouv.fr/sitemap.xml",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/sitemap.xml",
 							"method": "GET",
@@ -571,7 +571,7 @@
 					"desc": "<p>A dangerous JS function seems to be in use that would leave the site vulnerable.</p>",
 					"instances":[ 
 						{
-							"id": "144",
+							"id": "146",
 							"uri": "https://aides-agri.beta.gouv.fr/static/vendor/htmx.92618984f18b.js",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/vendor\/htmx.92618984f18b.js",
 							"method": "GET",
@@ -588,7 +588,7 @@
 					"reference": "<p>https://v17.angular.io/guide/security</p>",
 					"cweid": "749",
 					"wascid": "-1",
-					"sourceid": "286"
+					"sourceid": "206"
 				},
 				{
 					"pluginid": "110009",
@@ -601,7 +601,7 @@
 					"desc": "<p>The full path of files which might be sensitive has been exposed to the client.</p>",
 					"instances":[ 
 						{
-							"id": "189",
+							"id": "187",
 							"uri": "https://aides-agri.beta.gouv.fr/MWh",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/MWh",
 							"method": "GET",
@@ -611,7 +611,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "190",
+							"id": "188",
 							"uri": "https://aides-agri.beta.gouv.fr/detail?cdDispositif=IA_AM_IAHP_26_AV",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/detail (cdDispositif)",
 							"method": "GET",
@@ -621,7 +621,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "147",
+							"id": "86",
 							"uri": "https://aides-agri.beta.gouv.fr/envoyer-les-resultats-par-courriel",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/envoyer-les-resultats-par-courriel",
 							"method": "GET",
@@ -631,7 +631,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "143",
+							"id": "20",
 							"uri": "https://aides-agri.beta.gouv.fr/etape",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
@@ -641,7 +641,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "149",
+							"id": "68",
 							"uri": "https://aides-agri.beta.gouv.fr/feedback-themes-sujets",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/feedback-themes-sujets",
 							"method": "GET",
@@ -651,7 +651,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "191",
+							"id": "189",
 							"uri": "https://aides-agri.beta.gouv.fr/ha",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/ha",
 							"method": "GET",
@@ -661,7 +661,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "145",
+							"id": "49",
 							"uri": "https://aides-agri.beta.gouv.fr/resultats",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/resultats",
 							"method": "GET",
@@ -671,7 +671,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "148",
+							"id": "46",
 							"uri": "https://aides-agri.beta.gouv.fr/trouver-ma-commune",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/trouver-ma-commune",
 							"method": "GET",
@@ -681,7 +681,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "146",
+							"id": "61",
 							"uri": "https://aides-agri.beta.gouv.fr/trouver-mon-entreprise",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/trouver-mon-entreprise",
 							"method": "GET",
@@ -695,10 +695,10 @@
 					"systemic": false,
 					"solution": "<p>Disable directory browsing in your web server. Refer to the web server documentation.</p>",
 					"otherinfo": "",
-					"reference": "<p>https://owasp.org/www-community/attacks/Full_Path_Disclosure</p>",
+					"reference": "<p>https://community.owasp.org/attacks/Full_Path_Disclosure</p>",
 					"cweid": "209",
 					"wascid": "13",
-					"sourceid": "851"
+					"sourceid": "832"
 				},
 				{
 					"pluginid": "10063",
@@ -711,7 +711,7 @@
 					"desc": "<p>Permissions Policy Header is an added layer of security that helps to restrict from unauthorized access or usage of browser/client features by web resources. This policy ensures the user privacy by limiting or specifying the features of the browsers can be used by the web resources. Permissions Policy provides a set of standard HTTP headers that allow website owners to limit which features of browsers can be used by the page such as camera, microphone, location, full screen etc.</p>",
 					"instances":[ 
 						{
-							"id": "7",
+							"id": "38",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -721,7 +721,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "39",
+							"id": "34",
 							"uri": "https://aides-agri.beta.gouv.fr/",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
 							"method": "GET",
@@ -731,9 +731,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "74",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/a-propos",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/a-propos",
+							"id": "32",
+							"uri": "https://aides-agri.beta.gouv.fr/etape",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -741,9 +741,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "47",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/declaration-accessibilite",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/declaration-accessibilite",
+							"id": "58",
+							"uri": "https://aides-agri.beta.gouv.fr/resultats",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/resultats",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -751,9 +751,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "60",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/mentions-legales",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/mentions-legales",
+							"id": "56",
+							"uri": "https://aides-agri.beta.gouv.fr/trouver-ma-commune",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/trouver-ma-commune",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -781,114 +781,134 @@
 					"desc": "<p>Base64 encoded data was disclosed by the application/web server. Note: in the interests of performance not all base64 strings in the response were analyzed individually, the entire response should be looked at by the analyst/security team/developer(s).</p>",
 					"instances":[ 
 						{
+							"id": "65",
+							"uri": "https://aides-agri.beta.gouv.fr",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "dNX9DcrEiNU3pHYFx4FeaAMUqO0A7Ovu",
+							"otherinfo": "t\uFFFD\uFFFD\r\uFFFD\u0108\uFFFD7\uFFFDv\\x0005\u01C1^h\\x0003\\x0014\uFFFD\uFFFD\\x0000\uFFFD\uFFFD\uFFFD"
+						},
+						{
+							"id": "13",
+							"uri": "https://aides-agri.beta.gouv.fr",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "pY8VZL1WIsLvHWYSMrM2JH8l5TYbgkPo",
+							"otherinfo": "\uFFFD\uFFFD\\x0015d\uFFFDV\"\uFFFD\uFFFD\\x001df\\x00122\uFFFD6$%\uFFFD6\\x001b\uFFFDC\uFFFD"
+						},
+						{
 							"id": "19",
-							"uri": "https://aides-agri.beta.gouv.fr",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "8WvGxxIqByieWQfaLbZa3rWxPQ7X2bJ0",
-							"otherinfo": "\uFFFDk\uFFFD\uFFFD\\x0012*\\x0007(\uFFFDY\\x0007\uFFFD-\uFFFDZ\u07B5\uFFFD=\\x000e\uFFFD\u0672t"
-						},
-						{
-							"id": "1",
-							"uri": "https://aides-agri.beta.gouv.fr",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "H2hBq95Q7p8oqAU8aECDWA3jkvJzPquZ",
-							"otherinfo": "\\x001fhA\uFFFD\uFFFDP\uFFFD(\uFFFD\\x0005<h@\uFFFDX\r\uFFFD\uFFFDs>\uFFFD\uFFFD"
-						},
-						{
-							"id": "15",
 							"uri": "https://aides-agri.beta.gouv.fr/",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "8WvGxxIqByieWQfaLbZa3rWxPQ7X2bJ0",
-							"otherinfo": "\uFFFDk\uFFFD\uFFFD\\x0012*\\x0007(\uFFFDY\\x0007\uFFFD-\uFFFDZ\u07B5\uFFFD=\\x000e\uFFFD\u0672t"
+							"evidence": "wKafhk68eBJAvs3aFpHai5Moaus7Uz4p",
+							"otherinfo": "\uFFFD\uFFFD\uFFFD\uFFFDN\uFFFDx\\x0012@\uFFFD\uFFFD\uFFFD\\x0016\uFFFD\u068B\uFFFD(j\uFFFD;S>)"
 						},
 						{
-							"id": "80",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?themes=4",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (themes)",
+							"id": "85",
+							"uri": "https://aides-agri.beta.gouv.fr/envoyer-les-resultats-par-courriel",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/envoyer-les-resultats-par-courriel",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "8WvGxxIqByieWQfaLbZa3rWxPQ7X2bJ0",
-							"otherinfo": "\uFFFDk\uFFFD\uFFFD\\x0012*\\x0007(\uFFFDY\\x0007\uFFFD-\uFFFDZ\u07B5\uFFFD=\\x000e\uFFFD\u0672t"
+							"evidence": "wKafhk68eBJAvs3aFpHai5Moaus7Uz4p",
+							"otherinfo": "\uFFFD\uFFFD\uFFFD\uFFFDN\uFFFDx\\x0012@\uFFFD\uFFFD\uFFFD\\x0016\uFFFD\u068B\uFFFD(j\uFFFD;S>)"
 						},
 						{
-							"id": "72",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/a-propos",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/a-propos",
+							"id": "7",
+							"uri": "https://aides-agri.beta.gouv.fr/etape",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "8WvGxxIqByieWQfaLbZa3rWxPQ7X2bJ0",
-							"otherinfo": "\uFFFDk\uFFFD\uFFFD\\x0012*\\x0007(\uFFFDY\\x0007\uFFFD-\uFFFDZ\u07B5\uFFFD=\\x000e\uFFFD\u0672t"
+							"evidence": "wKafhk68eBJAvs3aFpHai5Moaus7Uz4p",
+							"otherinfo": "\uFFFD\uFFFD\uFFFD\uFFFDN\uFFFDx\\x0012@\uFFFD\uFFFD\uFFFD\\x0016\uFFFD\u068B\uFFFD(j\uFFFD;S>)"
 						},
 						{
-							"id": "76",
+							"id": "67",
+							"uri": "https://aides-agri.beta.gouv.fr/feedback-themes-sujets",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/feedback-themes-sujets",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "wKafhk68eBJAvs3aFpHai5Moaus7Uz4p",
+							"otherinfo": "\uFFFD\uFFFD\uFFFD\uFFFDN\uFFFDx\\x0012@\uFFFD\uFFFD\uFFFD\\x0016\uFFFD\u068B\uFFFD(j\uFFFD;S>)"
+						},
+						{
+							"id": "97",
 							"uri": "https://aides-agri.beta.gouv.fr/pages/cgu",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/cgu",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "8WvGxxIqByieWQfaLbZa3rWxPQ7X2bJ0",
-							"otherinfo": "\uFFFDk\uFFFD\uFFFD\\x0012*\\x0007(\uFFFDY\\x0007\uFFFD-\uFFFDZ\u07B5\uFFFD=\\x000e\uFFFD\u0672t"
+							"evidence": "wKafhk68eBJAvs3aFpHai5Moaus7Uz4p",
+							"otherinfo": "\uFFFD\uFFFD\uFFFD\uFFFDN\uFFFDx\\x0012@\uFFFD\uFFFD\uFFFD\\x0016\uFFFD\u068B\uFFFD(j\uFFFD;S>)"
 						},
 						{
-							"id": "45",
+							"id": "90",
 							"uri": "https://aides-agri.beta.gouv.fr/pages/declaration-accessibilite",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/declaration-accessibilite",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "8WvGxxIqByieWQfaLbZa3rWxPQ7X2bJ0",
-							"otherinfo": "\uFFFDk\uFFFD\uFFFD\\x0012*\\x0007(\uFFFDY\\x0007\uFFFD-\uFFFDZ\u07B5\uFFFD=\\x000e\uFFFD\u0672t"
+							"evidence": "wKafhk68eBJAvs3aFpHai5Moaus7Uz4p",
+							"otherinfo": "\uFFFD\uFFFD\uFFFD\uFFFDN\uFFFDx\\x0012@\uFFFD\uFFFD\uFFFD\\x0016\uFFFD\u068B\uFFFD(j\uFFFD;S>)"
 						},
 						{
-							"id": "87",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/donnees-personnelles",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/donnees-personnelles",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "8WvGxxIqByieWQfaLbZa3rWxPQ7X2bJ0",
-							"otherinfo": "\uFFFDk\uFFFD\uFFFD\\x0012*\\x0007(\uFFFDY\\x0007\uFFFD-\uFFFDZ\u07B5\uFFFD=\\x000e\uFFFD\u0672t"
-						},
-						{
-							"id": "55",
+							"id": "92",
 							"uri": "https://aides-agri.beta.gouv.fr/pages/mentions-legales",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/mentions-legales",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "8WvGxxIqByieWQfaLbZa3rWxPQ7X2bJ0",
-							"otherinfo": "\uFFFDk\uFFFD\uFFFD\\x0012*\\x0007(\uFFFDY\\x0007\uFFFD-\uFFFDZ\u07B5\uFFFD=\\x000e\uFFFD\u0672t"
+							"evidence": "wKafhk68eBJAvs3aFpHai5Moaus7Uz4p",
+							"otherinfo": "\uFFFD\uFFFD\uFFFD\uFFFDN\uFFFDx\\x0012@\uFFFD\uFFFD\uFFFD\\x0016\uFFFD\u068B\uFFFD(j\uFFFD;S>)"
 						},
 						{
-							"id": "101",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/statistiques",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/statistiques",
+							"id": "45",
+							"uri": "https://aides-agri.beta.gouv.fr/resultats",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/resultats",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "8WvGxxIqByieWQfaLbZa3rWxPQ7X2bJ0",
-							"otherinfo": "\uFFFDk\uFFFD\uFFFD\\x0012*\\x0007(\uFFFDY\\x0007\uFFFD-\uFFFDZ\u07B5\uFFFD=\\x000e\uFFFD\u0672t"
+							"evidence": "wKafhk68eBJAvs3aFpHai5Moaus7Uz4p",
+							"otherinfo": "\uFFFD\uFFFD\uFFFD\uFFFDN\uFFFDx\\x0012@\uFFFD\uFFFD\uFFFD\\x0016\uFFFD\u068B\uFFFD(j\uFFFD;S>)"
+						},
+						{
+							"id": "42",
+							"uri": "https://aides-agri.beta.gouv.fr/trouver-ma-commune",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/trouver-ma-commune",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "wKafhk68eBJAvs3aFpHai5Moaus7Uz4p",
+							"otherinfo": "\uFFFD\uFFFD\uFFFD\uFFFDN\uFFFDx\\x0012@\uFFFD\uFFFD\uFFFD\\x0016\uFFFD\u068B\uFFFD(j\uFFFD;S>)"
+						},
+						{
+							"id": "60",
+							"uri": "https://aides-agri.beta.gouv.fr/trouver-mon-entreprise",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/trouver-mon-entreprise",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "wKafhk68eBJAvs3aFpHai5Moaus7Uz4p",
+							"otherinfo": "\uFFFD\uFFFD\uFFFD\uFFFDN\uFFFDx\\x0012@\uFFFD\uFFFD\uFFFD\\x0016\uFFFD\u068B\uFFFD(j\uFFFD;S>)"
 						}
 					],
-					"count": "10",
+					"count": "12",
 					"systemic": false,
 					"solution": "<p>Manually confirm that the Base64 data does not leak sensitive information, and that the data cannot be aggregated/used to exploit other vulnerabilities.</p>",
-					"otherinfo": "<p>\uFFFDk\uFFFD\uFFFD\\x0012*\\x0007(\uFFFDY\\x0007\uFFFD-\uFFFDZ\u07B5\uFFFD=\\x000e\uFFFD\u0672t</p>",
+					"otherinfo": "<p>t\uFFFD\uFFFD\r\uFFFD\u0108\uFFFD7\uFFFDv\\x0005\u01C1^h\\x0003\\x0014\uFFFD\uFFFD\\x0000\uFFFD\uFFFD\uFFFD</p>",
 					"reference": "<p>https://projects.webappsec.org/w/page/13246936/Information%20Leakage</p>",
 					"cweid": "319",
 					"wascid": "13",
-					"sourceid": "6"
+					"sourceid": "176"
 				},
 				{
 					"pluginid": "10024",
@@ -901,8 +921,8 @@
 					"desc": "<p>The request appeared to contain sensitive information leaked in the URL. This can violate PCI and most organizational compliance policies. You can configure the list of strings for this check to add or remove values specific to your environment.</p>",
 					"instances":[ 
 						{
-							"id": "195",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?complements=ZAP&departement=01&email=zaproxy%40example.com&filieres=1&optin-user-research=on&profil=None&sujets=1&themes=4&tri=cloture&voir_fermees=on",
+							"id": "193",
+							"uri": "https://aides-agri.beta.gouv.fr/aides?complements=ZAP&departement=01&email=zaproxy%40example.com&filieres=1&optin-user-research=on&profil=None&sujets=1&themes=2&tri=cloture&voir_fermees=on",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (complements,departement,email,filieres,optin-user-research,profil,sujets,themes,tri,voir_fermees)",
 							"method": "GET",
 							"param": "email",
@@ -911,7 +931,7 @@
 							"otherinfo": "The URL contains email address(es)."
 						},
 						{
-							"id": "187",
+							"id": "172",
 							"uri": "https://aides-agri.beta.gouv.fr/aides?complements=ZAP&email=zaproxy%40example.com&optin-user-research=on",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (complements,email,optin-user-research)",
 							"method": "GET",
@@ -921,7 +941,7 @@
 							"otherinfo": "The URL contains email address(es)."
 						},
 						{
-							"id": "188",
+							"id": "173",
 							"uri": "https://aides-agri.beta.gouv.fr/aides?complements=ZAP&email=zaproxy%40example.com&optin-user-research=on",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (complements,email,optin-user-research)",
 							"method": "GET",
@@ -931,8 +951,8 @@
 							"otherinfo": "The URL contains potentially sensitive information. The following string was found via the pattern: user\noptin-user-research"
 						},
 						{
-							"id": "174",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?complements=ZAP&email=zaproxy%40example.com&optin-user-research=on&themes=4",
+							"id": "176",
+							"uri": "https://aides-agri.beta.gouv.fr/aides?complements=ZAP&email=zaproxy%40example.com&optin-user-research=on&themes=2",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (complements,email,optin-user-research,themes)",
 							"method": "GET",
 							"param": "email",
@@ -941,8 +961,8 @@
 							"otherinfo": "The URL contains email address(es)."
 						},
 						{
-							"id": "175",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?complements=ZAP&email=zaproxy%40example.com&optin-user-research=on&themes=4",
+							"id": "177",
+							"uri": "https://aides-agri.beta.gouv.fr/aides?complements=ZAP&email=zaproxy%40example.com&optin-user-research=on&themes=2",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (complements,email,optin-user-research,themes)",
 							"method": "GET",
 							"param": "optin-user-research",
@@ -958,7 +978,7 @@
 					"reference": "",
 					"cweid": "598",
 					"wascid": "13",
-					"sourceid": "1129"
+					"sourceid": "1144"
 				},
 				{
 					"pluginid": "10027",
@@ -971,7 +991,7 @@
 					"desc": "<p>The response appears to contain suspicious comments which may help an attacker.</p>",
 					"instances":[ 
 						{
-							"id": "141",
+							"id": "131",
 							"uri": "https://aides-agri.beta.gouv.fr/aides",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides",
 							"method": "GET",
@@ -981,8 +1001,8 @@
 							"otherinfo": "The following pattern was used: \\bFIXME\\b and was detected in likely comment: \"// FIXME very hacky way to prevent DSFR crash because of Toggle component not supporting htmx swapping\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "120",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?themes=4",
+							"id": "134",
+							"uri": "https://aides-agri.beta.gouv.fr/aides?themes=2",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (themes)",
 							"method": "GET",
 							"param": "",
@@ -991,7 +1011,7 @@
 							"otherinfo": "The following pattern was used: \\bFIXME\\b and was detected in likely comment: \"// FIXME very hacky way to prevent DSFR crash because of Toggle component not supporting htmx swapping\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "160",
+							"id": "142",
 							"uri": "https://aides-agri.beta.gouv.fr/static/vendor/htmx.92618984f18b.js",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/vendor\/htmx.92618984f18b.js",
 							"method": "GET",
@@ -1001,7 +1021,7 @@
 							"otherinfo": "The following pattern was used: \\bTODO\\b and was detected 2 times, the first in likely comment: \"// TODO: `composed: true` here is a hack to make global event handlers work with events in shadow DOM\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "157",
+							"id": "139",
 							"uri": "https://aides-agri.beta.gouv.fr/static/vendor/htmx.92618984f18b.js",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/vendor\/htmx.92618984f18b.js",
 							"method": "GET",
@@ -1011,7 +1031,7 @@
 							"otherinfo": "The following pattern was used: \\bSELECT\\b and was detected 7 times, the first in likely comment: \"// select-oob swaps\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "159",
+							"id": "141",
 							"uri": "https://aides-agri.beta.gouv.fr/static/vendor/htmx.92618984f18b.js",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/vendor\/htmx.92618984f18b.js",
 							"method": "GET",
@@ -1021,7 +1041,7 @@
 							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected 15 times, the first in likely comment: \"/**\n       * The default delay between receiving a response from the server and doing the swap.\n       * @type number\n       * @\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "156",
+							"id": "138",
 							"uri": "https://aides-agri.beta.gouv.fr/static/vendor/htmx.92618984f18b.js",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/vendor\/htmx.92618984f18b.js",
 							"method": "GET",
@@ -1031,7 +1051,7 @@
 							"otherinfo": "The following pattern was used: \\bBUGS\\b and was detected in likely comment: \"//   click - on OSX buttons do not focus on click see https://bugs.webkit.org/show_bug.cgi?id=13724\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "158",
+							"id": "140",
 							"uri": "https://aides-agri.beta.gouv.fr/static/vendor/htmx.92618984f18b.js",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/vendor\/htmx.92618984f18b.js",
 							"method": "GET",
@@ -1041,7 +1061,7 @@
 							"otherinfo": "The following pattern was used: \\bUSER\\b and was detected 2 times, the first in likely comment: \"/**\n       * Whether to report input validation errors to the end user and update focus to the first input that fails validation\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "155",
+							"id": "137",
 							"uri": "https://aides-agri.beta.gouv.fr/static/vendor/htmx.92618984f18b.js",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/vendor\/htmx.92618984f18b.js",
 							"method": "GET",
@@ -1051,7 +1071,7 @@
 							"otherinfo": "The following pattern was used: \\bLATER\\b and was detected 2 times, the first in likely comment: \"/**\n       * The default implementation of **getWebSocketReconnectDelay** for reconnecting after unexpected connection loss by t\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "161",
+							"id": "143",
 							"uri": "https://aides-agri.beta.gouv.fr/static/vendor/htmx.92618984f18b.js",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/static\/vendor\/htmx.92618984f18b.js",
 							"method": "GET",
@@ -1068,7 +1088,7 @@
 					"reference": "",
 					"cweid": "615",
 					"wascid": "13",
-					"sourceid": "253"
+					"sourceid": "214"
 				},
 				{
 					"pluginid": "10109",
@@ -1081,7 +1101,7 @@
 					"desc": "<p>The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.</p>",
 					"instances":[ 
 						{
-							"id": "13",
+							"id": "30",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -1091,7 +1111,7 @@
 							"otherinfo": "Links have been found with a target of '_self' - this is often used by modern frameworks to force a full page reload."
 						},
 						{
-							"id": "66",
+							"id": "29",
 							"uri": "https://aides-agri.beta.gouv.fr/",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
 							"method": "GET",
@@ -1101,7 +1121,7 @@
 							"otherinfo": "Links have been found with a target of '_self' - this is often used by modern frameworks to force a full page reload."
 						},
 						{
-							"id": "142",
+							"id": "132",
 							"uri": "https://aides-agri.beta.gouv.fr/aides",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides",
 							"method": "GET",
@@ -1111,8 +1131,8 @@
 							"otherinfo": "Links have been found that do not have traditional href attributes, which is an indication that this is a modern web application."
 						},
 						{
-							"id": "121",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?themes=4",
+							"id": "135",
+							"uri": "https://aides-agri.beta.gouv.fr/aides?themes=2",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (themes)",
 							"method": "GET",
 							"param": "",
@@ -1121,7 +1141,7 @@
 							"otherinfo": "Links have been found that do not have traditional href attributes, which is an indication that this is a modern web application."
 						},
 						{
-							"id": "93",
+							"id": "118",
 							"uri": "https://aides-agri.beta.gouv.fr/pages/a-propos",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/a-propos",
 							"method": "GET",
@@ -1151,7 +1171,7 @@
 					"desc": "<p>The cache-control header has not been set properly or is missing, allowing the browser and proxies to cache content. For static assets like css, js, or image files this might be intended, however, the resources should be reviewed to ensure that no sensitive content will be cached.</p>",
 					"instances":[ 
 						{
-							"id": "10",
+							"id": "23",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -1161,7 +1181,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "59",
+							"id": "26",
 							"uri": "https://aides-agri.beta.gouv.fr/",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
 							"method": "GET",
@@ -1171,7 +1191,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "52",
+							"id": "93",
 							"uri": "https://aides-agri.beta.gouv.fr/pages/declaration-accessibilite",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/declaration-accessibilite",
 							"method": "GET",
@@ -1181,7 +1201,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "36",
+							"id": "4",
 							"uri": "https://aides-agri.beta.gouv.fr/robots.txt",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/robots.txt",
 							"method": "GET",
@@ -1191,7 +1211,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "48",
+							"id": "43",
 							"uri": "https://aides-agri.beta.gouv.fr/sitemap.xml",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/sitemap.xml",
 							"method": "GET",
@@ -1221,7 +1241,7 @@
 					"desc": "<p>Specifies how and where the data would be used. For instance, if the value is audio, then the requested resource must be audio data and not any other type of resource.</p>",
 					"instances":[ 
 						{
-							"id": "4",
+							"id": "16",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -1231,9 +1251,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "26",
-							"uri": "https://aides-agri.beta.gouv.fr/",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
+							"id": "10",
+							"uri": "https://aides-agri.beta.gouv.fr/etape",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
 							"param": "Sec-Fetch-Dest",
 							"attack": "",
@@ -1241,7 +1261,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "22",
+							"id": "2",
 							"uri": "https://aides-agri.beta.gouv.fr/robots.txt",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/robots.txt",
 							"method": "GET",
@@ -1271,7 +1291,7 @@
 					"desc": "<p>Allows to differentiate between requests for navigating between HTML pages and requests for loading resources like images, audio etc.</p>",
 					"instances":[ 
 						{
-							"id": "3",
+							"id": "15",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -1281,9 +1301,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "24",
-							"uri": "https://aides-agri.beta.gouv.fr/",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
+							"id": "9",
+							"uri": "https://aides-agri.beta.gouv.fr/etape",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
 							"param": "Sec-Fetch-Mode",
 							"attack": "",
@@ -1291,7 +1311,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "20",
+							"id": "1",
 							"uri": "https://aides-agri.beta.gouv.fr/robots.txt",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/robots.txt",
 							"method": "GET",
@@ -1321,7 +1341,7 @@
 					"desc": "<p>Specifies the relationship between request initiator's origin and target's origin.</p>",
 					"instances":[ 
 						{
-							"id": "2",
+							"id": "14",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -1331,9 +1351,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "16",
-							"uri": "https://aides-agri.beta.gouv.fr/",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
+							"id": "8",
+							"uri": "https://aides-agri.beta.gouv.fr/etape",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
 							"param": "Sec-Fetch-Site",
 							"attack": "",
@@ -1341,7 +1361,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "17",
+							"id": "0",
 							"uri": "https://aides-agri.beta.gouv.fr/robots.txt",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/robots.txt",
 							"method": "GET",
@@ -1371,7 +1391,7 @@
 					"desc": "<p>Specifies if a navigation request was initiated by a user.</p>",
 					"instances":[ 
 						{
-							"id": "5",
+							"id": "17",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -1381,9 +1401,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "31",
-							"uri": "https://aides-agri.beta.gouv.fr/",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
+							"id": "11",
+							"uri": "https://aides-agri.beta.gouv.fr/etape",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
 							"param": "Sec-Fetch-User",
 							"attack": "",
@@ -1391,7 +1411,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "25",
+							"id": "3",
 							"uri": "https://aides-agri.beta.gouv.fr/robots.txt",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/robots.txt",
 							"method": "GET",
@@ -1421,7 +1441,7 @@
 					"desc": "<p>The given response has been identified as containing a session management token. The 'Other Info' field contains a set of header tokens that can be used in the Header Based Session Management Method. If the request is in a context which has a Session Management Method set to \"Auto-Detect\" then this rule will change the session management to use the tokens identified.</p>",
 					"instances":[ 
 						{
-							"id": "0",
+							"id": "12",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -1431,7 +1451,7 @@
 							"otherinfo": "cookie:csrftoken"
 						},
 						{
-							"id": "14",
+							"id": "18",
 							"uri": "https://aides-agri.beta.gouv.fr/",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
 							"method": "GET",
@@ -1441,9 +1461,9 @@
 							"otherinfo": "cookie:csrftoken"
 						},
 						{
-							"id": "79",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?themes=4",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (themes)",
+							"id": "84",
+							"uri": "https://aides-agri.beta.gouv.fr/envoyer-les-resultats-par-courriel",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/envoyer-les-resultats-par-courriel",
 							"method": "GET",
 							"param": "csrftoken",
 							"attack": "",
@@ -1451,9 +1471,9 @@
 							"otherinfo": "cookie:csrftoken"
 						},
 						{
-							"id": "71",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/a-propos",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/a-propos",
+							"id": "6",
+							"uri": "https://aides-agri.beta.gouv.fr/etape",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
 							"param": "csrftoken",
 							"attack": "",
@@ -1461,7 +1481,17 @@
 							"otherinfo": "cookie:csrftoken"
 						},
 						{
-							"id": "75",
+							"id": "66",
+							"uri": "https://aides-agri.beta.gouv.fr/feedback-themes-sujets",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/feedback-themes-sujets",
+							"method": "GET",
+							"param": "csrftoken",
+							"attack": "",
+							"evidence": "csrftoken",
+							"otherinfo": "cookie:csrftoken"
+						},
+						{
+							"id": "96",
 							"uri": "https://aides-agri.beta.gouv.fr/pages/cgu",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/cgu",
 							"method": "GET",
@@ -1471,7 +1501,7 @@
 							"otherinfo": "cookie:csrftoken"
 						},
 						{
-							"id": "44",
+							"id": "89",
 							"uri": "https://aides-agri.beta.gouv.fr/pages/declaration-accessibilite",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/declaration-accessibilite",
 							"method": "GET",
@@ -1481,17 +1511,7 @@
 							"otherinfo": "cookie:csrftoken"
 						},
 						{
-							"id": "83",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/donnees-personnelles",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/donnees-personnelles",
-							"method": "GET",
-							"param": "csrftoken",
-							"attack": "",
-							"evidence": "csrftoken",
-							"otherinfo": "cookie:csrftoken"
-						},
-						{
-							"id": "53",
+							"id": "91",
 							"uri": "https://aides-agri.beta.gouv.fr/pages/mentions-legales",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/mentions-legales",
 							"method": "GET",
@@ -1501,9 +1521,29 @@
 							"otherinfo": "cookie:csrftoken"
 						},
 						{
-							"id": "100",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/statistiques",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/statistiques",
+							"id": "44",
+							"uri": "https://aides-agri.beta.gouv.fr/resultats",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/resultats",
+							"method": "GET",
+							"param": "csrftoken",
+							"attack": "",
+							"evidence": "csrftoken",
+							"otherinfo": "cookie:csrftoken"
+						},
+						{
+							"id": "41",
+							"uri": "https://aides-agri.beta.gouv.fr/trouver-ma-commune",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/trouver-ma-commune",
+							"method": "GET",
+							"param": "csrftoken",
+							"attack": "",
+							"evidence": "csrftoken",
+							"otherinfo": "cookie:csrftoken"
+						},
+						{
+							"id": "59",
+							"uri": "https://aides-agri.beta.gouv.fr/trouver-mon-entreprise",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/trouver-mon-entreprise",
 							"method": "GET",
 							"param": "csrftoken",
 							"attack": "",
@@ -1511,7 +1551,7 @@
 							"otherinfo": "cookie:csrftoken"
 						}
 					],
-					"count": "9",
+					"count": "11",
 					"systemic": false,
 					"solution": "<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>",
 					"otherinfo": "<p>cookie:csrftoken</p>",
@@ -1531,7 +1571,7 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
 					"instances":[ 
 						{
-							"id": "6",
+							"id": "35",
 							"uri": "https://aides-agri.beta.gouv.fr",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr",
 							"method": "GET",
@@ -1541,7 +1581,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "35",
+							"id": "33",
 							"uri": "https://aides-agri.beta.gouv.fr/",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/",
 							"method": "GET",
@@ -1551,9 +1591,9 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "46",
-							"uri": "https://aides-agri.beta.gouv.fr/pages/declaration-accessibilite",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/pages\/declaration-accessibilite",
+							"id": "31",
+							"uri": "https://aides-agri.beta.gouv.fr/etape",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/etape",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -1561,19 +1601,19 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "27",
-							"uri": "https://aides-agri.beta.gouv.fr/robots.txt",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/robots.txt",
+							"id": "52",
+							"uri": "https://aides-agri.beta.gouv.fr/sitemap.xml",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/sitemap.xml",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "max-age=60",
-							"otherinfo": ""
+							"evidence": "",
+							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "28",
-							"uri": "https://aides-agri.beta.gouv.fr/sitemap.xml",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/sitemap.xml",
+							"id": "55",
+							"uri": "https://aides-agri.beta.gouv.fr/trouver-ma-commune",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/trouver-ma-commune",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -1601,7 +1641,7 @@
 					"desc": "<p>This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.</p>",
 					"instances":[ 
 						{
-							"id": "151",
+							"id": "156",
 							"uri": "https://aides-agri.beta.gouv.fr/?departement=01&filieres=1&profil=agri",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/ (departement,filieres,profil)",
 							"method": "GET",
@@ -1611,7 +1651,7 @@
 							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/?departement=01&filieres=1&profil=agri\n\nappears to include user input in:\na(n) [input] tag [value] attribute\n\nThe user input found was:\ndepartement=01\n\nThe user-controlled value was:\n01"
 						},
 						{
-							"id": "152",
+							"id": "157",
 							"uri": "https://aides-agri.beta.gouv.fr/?departement=01&filieres=1&profil=agri",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/ (departement,filieres,profil)",
 							"method": "GET",
@@ -1621,104 +1661,54 @@
 							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/?departement=01&filieres=1&profil=agri\n\nappears to include user input in:\na(n) [input] tag [value] attribute\n\nThe user input found was:\nprofil=agri\n\nThe user-controlled value was:\nagri"
 						},
 						{
-							"id": "164",
-							"uri": "https://aides-agri.beta.gouv.fr/aide/1916-ministere-de-lagriculture-de-lagro-alimentaire-et-de-la-souverainete-alimentaire-initiative-nationale-pour-lagriculture-francaise-inaf?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4",
+							"id": "158",
+							"uri": "https://aides-agri.beta.gouv.fr/aide/1386-franceagrimer-aide-aux-investissements-en-exploitations-pour-la-protection-contre-la-secheresse?breadcrumb_entry_point_title=Catalogue+de+dispositifs&breadcrumb_entry_point_url=%2Faides",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aide\/1386-franceagrimer-aide-aux-investissements-en-exploitations-pour-la-protection-contre-la-secheresse (breadcrumb_entry_point_title,breadcrumb_entry_point_url)",
+							"method": "GET",
+							"param": "breadcrumb_entry_point_url",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aide/1386-franceagrimer-aide-aux-investissements-en-exploitations-pour-la-protection-contre-la-secheresse?breadcrumb_entry_point_title=Catalogue+de+dispositifs&breadcrumb_entry_point_url=%2Faides\n\nappears to include user input in:\na(n) [a] tag [href] attribute\n\nThe user input found was:\nbreadcrumb_entry_point_url=/aides\n\nThe user-controlled value was:\n/aides"
+						},
+						{
+							"id": "161",
+							"uri": "https://aides-agri.beta.gouv.fr/aide/1916-ministere-de-lagriculture-de-lagro-alimentaire-et-de-la-souverainete-alimentaire-initiative-nationale-pour-lagriculture-francaise-inaf?breadcrumb_entry_point_title=Catalogue+de+dispositifs&breadcrumb_entry_point_url=%2Faides",
 							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aide\/1916-ministere-de-lagriculture-de-lagro-alimentaire-et-de-la-souverainete-alimentaire-initiative-nationale-pour-lagriculture-francaise-inaf (breadcrumb_entry_point_title,breadcrumb_entry_point_url)",
 							"method": "GET",
 							"param": "breadcrumb_entry_point_url",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aide/1916-ministere-de-lagriculture-de-lagro-alimentaire-et-de-la-souverainete-alimentaire-initiative-nationale-pour-lagriculture-francaise-inaf?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4\n\nappears to include user input in:\na(n) [a] tag [href] attribute\n\nThe user input found was:\nbreadcrumb_entry_point_url=/aides?themes=4\n\nThe user-controlled value was:\n/aides?themes=4"
+							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aide/1916-ministere-de-lagriculture-de-lagro-alimentaire-et-de-la-souverainete-alimentaire-initiative-nationale-pour-lagriculture-francaise-inaf?breadcrumb_entry_point_title=Catalogue+de+dispositifs&breadcrumb_entry_point_url=%2Faides\n\nappears to include user input in:\na(n) [a] tag [href] attribute\n\nThe user input found was:\nbreadcrumb_entry_point_url=/aides\n\nThe user-controlled value was:\n/aides"
 						},
 						{
 							"id": "167",
-							"uri": "https://aides-agri.beta.gouv.fr/aide/1917-direction-regionale-de-lalimentation-de-lagriculture-et-de-la-foret-dispositif-national-daccompagnement-des-projets-et-initiatives-dina-des-cooperatives-dutilisation-de-materiel-agricole-cuma?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aide\/1917-direction-regionale-de-lalimentation-de-lagriculture-et-de-la-foret-dispositif-national-daccompagnement-des-projets-et-initiatives-dina-des-cooperatives-dutilisation-de-materiel-agricole-cuma (breadcrumb_entry_point_title,breadcrumb_entry_point_url)",
+							"uri": "https://aides-agri.beta.gouv.fr/aide/2310-ministere-de-lagriculture-de-lagro-alimentaire-et-de-la-souverainete-alimentaire-remboursement-de-15-centimes-par-litre-sur-le-gnr-agricole?breadcrumb_entry_point_title=Catalogue+de+dispositifs&breadcrumb_entry_point_url=%2Faides",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aide\/2310-ministere-de-lagriculture-de-lagro-alimentaire-et-de-la-souverainete-alimentaire-remboursement-de-15-centimes-par-litre-sur-le-gnr-agricole (breadcrumb_entry_point_title,breadcrumb_entry_point_url)",
 							"method": "GET",
 							"param": "breadcrumb_entry_point_url",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aide/1917-direction-regionale-de-lalimentation-de-lagriculture-et-de-la-foret-dispositif-national-daccompagnement-des-projets-et-initiatives-dina-des-cooperatives-dutilisation-de-materiel-agricole-cuma?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4\n\nappears to include user input in:\na(n) [a] tag [href] attribute\n\nThe user input found was:\nbreadcrumb_entry_point_url=/aides?themes=4\n\nThe user-controlled value was:\n/aides?themes=4"
+							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aide/2310-ministere-de-lagriculture-de-lagro-alimentaire-et-de-la-souverainete-alimentaire-remboursement-de-15-centimes-par-litre-sur-le-gnr-agricole?breadcrumb_entry_point_title=Catalogue+de+dispositifs&breadcrumb_entry_point_url=%2Faides\n\nappears to include user input in:\na(n) [a] tag [href] attribute\n\nThe user input found was:\nbreadcrumb_entry_point_url=/aides\n\nThe user-controlled value was:\n/aides"
 						},
 						{
-							"id": "162",
-							"uri": "https://aides-agri.beta.gouv.fr/aide/1920-mutualite-sociale-agricole-soutien-agri-les-solutions-de-la-msa-pour-faire-face-aux-crises-agricoles?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aide\/1920-mutualite-sociale-agricole-soutien-agri-les-solutions-de-la-msa-pour-faire-face-aux-crises-agricoles (breadcrumb_entry_point_title,breadcrumb_entry_point_url)",
+							"id": "164",
+							"uri": "https://aides-agri.beta.gouv.fr/aide/782-direction-generale-des-finances-publiques-deductions-exceptionnelles-pour-les-vehicules-lourds-utilisant-des-energies-propres?breadcrumb_entry_point_title=Catalogue+de+dispositifs&breadcrumb_entry_point_url=%2Faides",
+							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aide\/782-direction-generale-des-finances-publiques-deductions-exceptionnelles-pour-les-vehicules-lourds-utilisant-des-energies-propres (breadcrumb_entry_point_title,breadcrumb_entry_point_url)",
 							"method": "GET",
 							"param": "breadcrumb_entry_point_url",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aide/1920-mutualite-sociale-agricole-soutien-agri-les-solutions-de-la-msa-pour-faire-face-aux-crises-agricoles?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4\n\nappears to include user input in:\na(n) [a] tag [href] attribute\n\nThe user input found was:\nbreadcrumb_entry_point_url=/aides?themes=4\n\nThe user-controlled value was:\n/aides?themes=4"
-						},
-						{
-							"id": "165",
-							"uri": "https://aides-agri.beta.gouv.fr/aide/2300-mutualite-sociale-agricole-delegues-msa-elus-benevoles-de-proximite?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aide\/2300-mutualite-sociale-agricole-delegues-msa-elus-benevoles-de-proximite (breadcrumb_entry_point_title,breadcrumb_entry_point_url)",
-							"method": "GET",
-							"param": "breadcrumb_entry_point_url",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aide/2300-mutualite-sociale-agricole-delegues-msa-elus-benevoles-de-proximite?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4\n\nappears to include user input in:\na(n) [a] tag [href] attribute\n\nThe user input found was:\nbreadcrumb_entry_point_url=/aides?themes=4\n\nThe user-controlled value was:\n/aides?themes=4"
-						},
-						{
-							"id": "166",
-							"uri": "https://aides-agri.beta.gouv.fr/aide/764-office-francais-de-la-biodiversite-mooc-entreprise-et-biodiversite?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aide\/764-office-francais-de-la-biodiversite-mooc-entreprise-et-biodiversite (breadcrumb_entry_point_title,breadcrumb_entry_point_url)",
-							"method": "GET",
-							"param": "breadcrumb_entry_point_url",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aide/764-office-francais-de-la-biodiversite-mooc-entreprise-et-biodiversite?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4\n\nappears to include user input in:\na(n) [a] tag [href] attribute\n\nThe user input found was:\nbreadcrumb_entry_point_url=/aides?themes=4\n\nThe user-controlled value was:\n/aides?themes=4"
-						},
-						{
-							"id": "163",
-							"uri": "https://aides-agri.beta.gouv.fr/aide/798-ddtm-audit-global-dexploitation-agricole?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aide\/798-ddtm-audit-global-dexploitation-agricole (breadcrumb_entry_point_title,breadcrumb_entry_point_url)",
-							"method": "GET",
-							"param": "breadcrumb_entry_point_url",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aide/798-ddtm-audit-global-dexploitation-agricole?breadcrumb_entry_point_title=Vos+r%C3%A9sultats&breadcrumb_entry_point_url=%2Faides%3Fthemes%3D4\n\nappears to include user input in:\na(n) [a] tag [href] attribute\n\nThe user input found was:\nbreadcrumb_entry_point_url=/aides?themes=4\n\nThe user-controlled value was:\n/aides?themes=4"
-						},
-						{
-							"id": "171",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?departement=01&filieres=1&profil=None&sujets=1&themes=4&tri=cloture&voir_fermees=on",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (departement,filieres,profil,sujets,themes,tri,voir_fermees)",
-							"method": "GET",
-							"param": "departement",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aides?departement=01&filieres=1&profil=None&sujets=1&themes=4&tri=cloture&voir_fermees=on\n\nappears to include user input in:\na(n) [option] tag [value] attribute\n\nThe user input found was:\ndepartement=01\n\nThe user-controlled value was:\n01"
-						},
-						{
-							"id": "169",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?departement=01&filieres=1&profil=None&sujets=1&themes=4&tri=cloture&voir_fermees=on",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (departement,filieres,profil,sujets,themes,tri,voir_fermees)",
-							"method": "GET",
-							"param": "profil",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aides?departement=01&filieres=1&profil=None&sujets=1&themes=4&tri=cloture&voir_fermees=on\n\nappears to include user input in:\na(n) [path] tag [stroke] attribute\n\nThe user input found was:\nprofil=None\n\nThe user-controlled value was:\nnone"
-						},
-						{
-							"id": "172",
-							"uri": "https://aides-agri.beta.gouv.fr/aides?departement=01&filieres=1&profil=None&sujets=1&themes=4&tri=cloture&voir_fermees=on",
-							"nodeName": "https:\/\/aides-agri.beta.gouv.fr\/aides (departement,filieres,profil,sujets,themes,tri,voir_fermees)",
-							"method": "GET",
-							"param": "tri",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aides?departement=01&filieres=1&profil=None&sujets=1&themes=4&tri=cloture&voir_fermees=on\n\nappears to include user input in:\na(n) [option] tag [value] attribute\n\nThe user input found was:\ntri=cloture\n\nThe user-controlled value was:\ncloture"
+							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttps://aides-agri.beta.gouv.fr/aide/782-direction-generale-des-finances-publiques-deductions-exceptionnelles-pour-les-vehicules-lourds-utilisant-des-energies-propres?breadcrumb_entry_point_title=Catalogue+de+dispositifs&breadcrumb_entry_point_url=%2Faides\n\nappears to include user input in:\na(n) [a] tag [href] attribute\n\nThe user input found was:\nbreadcrumb_entry_point_url=/aides\n\nThe user-controlled value was:\n/aides"
 						}
 					],
-					"count": "11",
+					"count": "6",
 					"systemic": false,
 					"solution": "<p>Validate all input and sanitize output it before writing to any HTML attributes.</p>",
 					"otherinfo": "<p>User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:</p><p></p><p>https://aides-agri.beta.gouv.fr/?departement=01&filieres=1&profil=agri</p><p></p><p>appears to include user input in:</p><p>a(n) [input] tag [value] attribute</p><p></p><p>The user input found was:</p><p>departement=01</p><p></p><p>The user-controlled value was:</p><p>01</p>",
 					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html</p>",
 					"cweid": "20",
 					"wascid": "20",
-					"sourceid": "303"
+					"sourceid": "408"
 				}
 			]
 		}
